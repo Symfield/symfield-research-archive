@@ -1,0 +1,119 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T03:03:26Z",
+      "timestamp": 1796699006981,
+      "version": "4.11.3"
+    },
+    "reference-count": 0,
+    "publisher": "Symfield Research",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "abstract": "<jats:p>This technical research note asks whether available but unrealized transitions can leave detectable consequences in a stochastic process. In a four-state process in which activation of unrealized transitions can remove edges from the admissible set, the probability of repeating the initial transition on first return to the starting state is shown to be exactly 2297/6000 (approximately 0.3828), against a null value of 1/3, giving a return bias of 99/2000. The bias is a functional of realized paths alone and separates the model from every stationary Markov chain on the visible states, including one with re-fit transition probabilities. It does not by itself identify residue from unrealized transitions as the mechanism, since another hidden-memory process favoring the last realized edge could reproduce it. Companion computational notes report mechanism stress tests, intervention and restoration analyses, and the identifiability of the unrealized-transition channel on K_n. A separate open spine records an observer-relative extension, covering compression, effective geometry, opposition-weighted coupling, coupled residue, history-dependent coupling and multiscale inference, as typed maps and constraints. No theorem connects that spine to the four-state result, and each equation is labelled as published mathematics, existing schema, derived result or open extension.</jats:p>",
+    "DOI": "10.66516/dpc0926",
+    "type": "report",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T02:36:56Z",
+      "timestamp": 1796697416000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Debris as Predictive Compression: An Exact Return Bias and an Open Equation Spine for Observer-Relative Coupling"
+    ],
+    "prefix": "10.66516",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-9748-4680",
+        "authenticated-orcid": false,
+        "given": "Nicole",
+        "family": "Flynn",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Symfield Research"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56161",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          17
+        ]
+      ]
+    },
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T02:36:57Z",
+      "timestamp": 1796697417000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://symfield.ai/debris-as-predictive-compression/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          17
+        ]
+      ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.66516/dpc0926",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          17
+        ]
+      ]
+    }
+  }
+}

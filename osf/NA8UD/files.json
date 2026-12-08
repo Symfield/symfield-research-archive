@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Tolerance-Modified Exactness and a Drift Diagnostic on  Finite Chain Complexes v0.3.pdf",
+    "osf_file_id": "6a625e97c620786d983debbb",
+    "path": "/Tolerance-Modified Exactness and a Drift Diagnostic on  Finite Chain Complexes v0.3.pdf",
+    "date_created": "2026-07-23T18:33:59.169038Z",
+    "date_modified": "2026-07-23T18:33:59.169038",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance-Modified Exactness and a Drift Diagnostic on  Finite Chain Complexes v0.3.pdf",
+        "size": 2163116,
+        "date_created": "2026-07-23T18:33:59.169038",
+        "sha256": "0eaf5f94eb2213f69919309ec02f049ee82aea108060a91ddbb3bcc452d87bfd",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/requirements.txt",
+    "osf_file_id": "6a625ef1f9faf490bb3dec0a",
+    "path": "/Tolerance Exactness Package/requirements.txt",
+    "date_created": "2026-07-23T18:35:29.279268Z",
+    "date_modified": "2026-07-23T18:35:29.279268",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__requirements.txt",
+        "size": 24,
+        "date_created": "2026-07-23T18:35:29.279268",
+        "sha256": "6bd31e587c06276bf231cec25395b5d4a0b1e38c4d2b00813b2dd96aad14f17a",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/tolerance_exactness_note.md",
+    "osf_file_id": "6a625ef2e8fa668269a323ce",
+    "path": "/Tolerance Exactness Package/tolerance_exactness_note.md",
+    "date_created": "2026-07-23T18:35:30.335082Z",
+    "date_modified": "2026-07-23T18:35:30.335082",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__tolerance_exactness_note.md",
+        "size": 17351,
+        "date_created": "2026-07-23T18:35:30.335082",
+        "sha256": "15b05f79c9ca7e61985e8f2b074fa19e4366fb2c78ab96e95e78d42bc54e70cf",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/README.md",
+    "osf_file_id": "6a625ef249df8f68053deb57",
+    "path": "/Tolerance Exactness Package/README.md",
+    "date_created": "2026-07-23T18:35:30.352114Z",
+    "date_modified": "2026-07-23T18:35:30.352114",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__README.md",
+        "size": 3758,
+        "date_created": "2026-07-23T18:35:30.352114",
+        "sha256": "2ac54d2e4dc9d4b54dbc190f4e66fc2cf27a4b8598a8245babf488aca8ec32d2",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/LICENSE",
+    "osf_file_id": "6a625ef292961974e2faaebb",
+    "path": "/Tolerance Exactness Package/LICENSE",
+    "date_created": "2026-07-23T18:35:30.364546Z",
+    "date_modified": "2026-07-23T18:35:30.364546",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__LICENSE",
+        "size": 1084,
+        "date_created": "2026-07-23T18:35:30.364546",
+        "sha256": "af2acfab410a5253b6660807cca8185879ded9151fe854574de68fd73d4e128f",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/void_reading_gate1.py",
+    "osf_file_id": "6a625ef228b6073bcdfaaf91",
+    "path": "/Tolerance Exactness Package/void_reading_gate1.py",
+    "date_created": "2026-07-23T18:35:30.829565Z",
+    "date_modified": "2026-07-23T18:35:30.829565",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__void_reading_gate1.py",
+        "size": 7007,
+        "date_created": "2026-07-23T18:35:30.829565",
+        "sha256": "f76f8582cdbe8e67f53d6d253e1e01298a06d464f88a2fe381f4b5fb0937e198",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/robust_test.py",
+    "osf_file_id": "6a625ef2f9faf490bb3dec0c",
+    "path": "/Tolerance Exactness Package/robust_test.py",
+    "date_created": "2026-07-23T18:35:30.846355Z",
+    "date_modified": "2026-07-23T18:35:30.846355",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__robust_test.py",
+        "size": 12559,
+        "date_created": "2026-07-23T18:35:30.846355",
+        "sha256": "f3c62eab8c29b8fa2232418825325086da4703bd3f2c4ccee758b5715dacb757",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/persistence_comparison.py",
+    "osf_file_id": "6a625ef2e8fa668269a323d0",
+    "path": "/Tolerance Exactness Package/persistence_comparison.py",
+    "date_created": "2026-07-23T18:35:30.879902Z",
+    "date_modified": "2026-07-23T18:35:30.879902",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__persistence_comparison.py",
+        "size": 5358,
+        "date_created": "2026-07-23T18:35:30.879902",
+        "sha256": "5eee287f5c435fd9ba67f795efe67ea1763c19807cb8039dd6f81384843b2952",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/tolerance_exactness.py",
+    "osf_file_id": "6a625ef3d7872c90303deddb",
+    "path": "/Tolerance Exactness Package/tolerance_exactness.py",
+    "date_created": "2026-07-23T18:35:31.070355Z",
+    "date_modified": "2026-07-23T18:35:31.070355",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__tolerance_exactness.py",
+        "size": 8588,
+        "date_created": "2026-07-23T18:35:31.070355",
+        "sha256": "75dca9c6b6f4b2dadaa8009dea110e095c0dd687a2d4368ea919d40854404b74",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/tau_persistence_regression.py",
+    "osf_file_id": "6a625ef3b65c5892effaadd0",
+    "path": "/Tolerance Exactness Package/tau_persistence_regression.py",
+    "date_created": "2026-07-23T18:35:31.388432Z",
+    "date_modified": "2026-07-23T18:35:31.388432",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__tau_persistence_regression.py",
+        "size": 6854,
+        "date_created": "2026-07-23T18:35:31.388432",
+        "sha256": "ad30164a1428004854ed5ccfd0e9ed9f6399f1d4964f2e709dcf36b261e44871",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Tolerance Exactness Package/trial3_f2.py",
+    "osf_file_id": "6a625ef349df8f68053deb59",
+    "path": "/Tolerance Exactness Package/trial3_f2.py",
+    "date_created": "2026-07-23T18:35:31.385323Z",
+    "date_modified": "2026-07-23T18:35:31.385323",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Tolerance Exactness Package__trial3_f2.py",
+        "size": 4649,
+        "date_created": "2026-07-23T18:35:31.385323",
+        "sha256": "833725885f6d962638c8a9817ac0f17c7d3492f10291f6410ed622febb8f7095",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  }
+]

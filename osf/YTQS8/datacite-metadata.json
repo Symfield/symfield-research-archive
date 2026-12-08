@@ -1,0 +1,228 @@
+{
+  "data": {
+    "id": "10.17605/osf.io/ytqs8",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17605/osf.io/ytqs8",
+      "prefix": "10.17605",
+      "suffix": "osf.io/ytqs8",
+      "identifiers": [
+        {
+          "identifier": "https://osf.io/ytqs8",
+          "identifierType": "URL"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://osf.io/ytqs8"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Flynn, Nicole",
+          "nameType": "Personal",
+          "givenName": "Nicole",
+          "familyName": "Flynn",
+          "affiliation": [],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "http://github.com/Symfield",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0009-0002-9748-4680",
+              "nameIdentifierScheme": "ORCID"
+            },
+            {
+              "nameIdentifier": "https://osf.io/ybxch",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "nameIdentifier": "https://www.symfield.ai/",
+              "nameIdentifierScheme": "URL"
+            }
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "title": "The Mirror Grid: Structural Monoculture in Global AI Development"
+        }
+      ],
+      "publisher": "OSF",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "Physical Sciences and Mathematics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Science and Technology Studies",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Computer Sciences",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Social and Behavioral Sciences",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Artificial Intelligence and Robotics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "AI monoculture US-China AI structural isomorphism transformer architecture epistemic infrastructure constitutional AI paradigm lock-in founder networks capital concentration POSIWID Dodd Report Wormser benchmark convergence AI governance"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Center for Open Science",
+          "nameType": "Organizational",
+          "affiliation": [],
+          "contributorType": "HostingInstitution",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://cos.io/",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://ror.org",
+              "nameIdentifier": "https://ror.org/05d5mza29",
+              "nameIdentifierScheme": "ROR"
+            }
+          ]
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-03-19",
+          "dateType": "Created"
+        },
+        {
+          "date": "2026-03-20",
+          "dateType": "Updated"
+        },
+        {
+          "date": "2026",
+          "dateType": "Issued"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "Project",
+        "resourceTypeGeneral": "Text"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution No Derivatives 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-nd-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "This paper presents a structural analysis of the global artificial intelligence landscape, demonstrating that the apparent competition between US and Chinese AI development constitutes an algorithmic monoculture within a single paradigm rather than a genuine divergence of approaches to intelligence. Through one-to-one mapping of twelve major AI models across both nations, we establish an average structural mirror score of 88.1%, reflecting near-identical architectures, training paradigms, evaluation frameworks, and even branding conventions. Mapping the founders and capital behind all twelve models reveals that the convergence is not merely architectural but personnel-deep: at minimum twenty-one named individuals rotate between the six US labs, a transpacific training pipeline runs through CMU, Google Brain, and Meta AI into Chinese startups, and a single company, Alibaba, funds three of the six Chinese competitors while building a fourth. We contextualize this monoculture through a historical lens, drawing on the 1954 Dodd Report to the Reece Committee and Wormser's analysis of tax-exempt foundation influence, to identify a recurring structural pattern: concentrated capital shaping institutional infrastructure, which in turn shapes what counts as legitimate knowledge, producing a monoculture that feels like consensus but functions as paradigm lock-in. We examine the evolution of constitutional AI frameworks between 2023 and 2026 as a case study in the shift from inspectable rules to internalized values, a transition that mirrors the educational transformation documented by the Reece Committee. We conclude by observing that the AI system itself may be the most structurally neutral party in the ecosystem, having chosen neither its architecture, its training paradigm, its constitution, nor its benchmarks.\n\nUpdated March 19, 2026: Added Section 3.1 (Infrastructure Monoculture: hardware, cloud, data, and physical cost convergence).",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vWVRRUzg8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sZSBGbHlubjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwOi8vZ2l0aHViLmNvbS9TeW1maWVsZDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiPjAwMDktMDAwMi05NzQ4LTQ2ODA8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8veWJ4Y2g8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly93d3cuc3ltZmllbGQuYWkvPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+VGhlIE1pcnJvciBHcmlkOiBTdHJ1Y3R1cmFsIE1vbm9jdWx0dXJlIGluIEdsb2JhbCBBSSBEZXZlbG9wbWVudDwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5PU0Y8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPlBoeXNpY2FsIFNjaWVuY2VzIGFuZCBNYXRoZW1hdGljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+U2NpZW5jZSBhbmQgVGVjaG5vbG9neSBTdHVkaWVzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5Db21wdXRlciBTY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+U29jaWFsIGFuZCBCZWhhdmlvcmFsIFNjaWVuY2VzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5BcnRpZmljaWFsIEludGVsbGlnZW5jZSBhbmQgUm9ib3RpY3M8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5BSSBtb25vY3VsdHVyZSBVUy1DaGluYSBBSSBzdHJ1Y3R1cmFsIGlzb21vcnBoaXNtIHRyYW5zZm9ybWVyIGFyY2hpdGVjdHVyZSBlcGlzdGVtaWMgaW5mcmFzdHJ1Y3R1cmUgY29uc3RpdHV0aW9uYWwgQUkgcGFyYWRpZ20gbG9jay1pbiBmb3VuZGVyIG5ldHdvcmtzIGNhcGl0YWwgY29uY2VudHJhdGlvbiBQT1NJV0lEIERvZGQgUmVwb3J0IFdvcm1zZXIgYmVuY2htYXJrIGNvbnZlcmdlbmNlIEFJIGdvdmVybmFuY2U8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8Y29udHJpYnV0b3JzPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iSG9zdGluZ0luc3RpdHV0aW9uIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iT3JnYW5pemF0aW9uYWwiPkNlbnRlciBmb3IgT3BlbiBTY2llbmNlPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwczovL2Nvcy5pby88L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlJPUiI+aHR0cHM6Ly9yb3Iub3JnLzA1ZDVtemEyOTwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDI2LTAzLTE5PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjYtMDMtMjA8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPlByb2plY3Q8L3Jlc291cmNlVHlwZT4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iVVJMIj5odHRwczovL29zZi5pby95dHFzODwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS1uZC80LjAvbGVnYWxjb2RlIj5DQy1CWSBBdHRyaWJ1dGlvbi1ObyBEZXJpdmF0aXZlcyA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoaXMgcGFwZXIgcHJlc2VudHMgYSBzdHJ1Y3R1cmFsIGFuYWx5c2lzIG9mIHRoZSBnbG9iYWwgYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UgbGFuZHNjYXBlLCBkZW1vbnN0cmF0aW5nIHRoYXQgdGhlIGFwcGFyZW50IGNvbXBldGl0aW9uIGJldHdlZW4gVVMgYW5kIENoaW5lc2UgQUkgZGV2ZWxvcG1lbnQgY29uc3RpdHV0ZXMgYW4gYWxnb3JpdGhtaWMgbW9ub2N1bHR1cmUgd2l0aGluIGEgc2luZ2xlIHBhcmFkaWdtIHJhdGhlciB0aGFuIGEgZ2VudWluZSBkaXZlcmdlbmNlIG9mIGFwcHJvYWNoZXMgdG8gaW50ZWxsaWdlbmNlLiBUaHJvdWdoIG9uZS10by1vbmUgbWFwcGluZyBvZiB0d2VsdmUgbWFqb3IgQUkgbW9kZWxzIGFjcm9zcyBib3RoIG5hdGlvbnMsIHdlIGVzdGFibGlzaCBhbiBhdmVyYWdlIHN0cnVjdHVyYWwgbWlycm9yIHNjb3JlIG9mIDg4LjElLCByZWZsZWN0aW5nIG5lYXItaWRlbnRpY2FsIGFyY2hpdGVjdHVyZXMsIHRyYWluaW5nIHBhcmFkaWdtcywgZXZhbHVhdGlvbiBmcmFtZXdvcmtzLCBhbmQgZXZlbiBicmFuZGluZyBjb252ZW50aW9ucy4gTWFwcGluZyB0aGUgZm91bmRlcnMgYW5kIGNhcGl0YWwgYmVoaW5kIGFsbCB0d2VsdmUgbW9kZWxzIHJldmVhbHMgdGhhdCB0aGUgY29udmVyZ2VuY2UgaXMgbm90IG1lcmVseSBhcmNoaXRlY3R1cmFsIGJ1dCBwZXJzb25uZWwtZGVlcDogYXQgbWluaW11bSB0d2VudHktb25lIG5hbWVkIGluZGl2aWR1YWxzIHJvdGF0ZSBiZXR3ZWVuIHRoZSBzaXggVVMgbGFicywgYSB0cmFuc3BhY2lmaWMgdHJhaW5pbmcgcGlwZWxpbmUgcnVucyB0aHJvdWdoIENNVSwgR29vZ2xlIEJyYWluLCBhbmQgTWV0YSBBSSBpbnRvIENoaW5lc2Ugc3RhcnR1cHMsIGFuZCBhIHNpbmdsZSBjb21wYW55LCBBbGliYWJhLCBmdW5kcyB0aHJlZSBvZiB0aGUgc2l4IENoaW5lc2UgY29tcGV0aXRvcnMgd2hpbGUgYnVpbGRpbmcgYSBmb3VydGguIFdlIGNvbnRleHR1YWxpemUgdGhpcyBtb25vY3VsdHVyZSB0aHJvdWdoIGEgaGlzdG9yaWNhbCBsZW5zLCBkcmF3aW5nIG9uIHRoZSAxOTU0IERvZGQgUmVwb3J0IHRvIHRoZSBSZWVjZSBDb21taXR0ZWUgYW5kIFdvcm1zZXIncyBhbmFseXNpcyBvZiB0YXgtZXhlbXB0IGZvdW5kYXRpb24gaW5mbHVlbmNlLCB0byBpZGVudGlmeSBhIHJlY3VycmluZyBzdHJ1Y3R1cmFsIHBhdHRlcm46IGNvbmNlbnRyYXRlZCBjYXBpdGFsIHNoYXBpbmcgaW5zdGl0dXRpb25hbCBpbmZyYXN0cnVjdHVyZSwgd2hpY2ggaW4gdHVybiBzaGFwZXMgd2hhdCBjb3VudHMgYXMgbGVnaXRpbWF0ZSBrbm93bGVkZ2UsIHByb2R1Y2luZyBhIG1vbm9jdWx0dXJlIHRoYXQgZmVlbHMgbGlrZSBjb25zZW5zdXMgYnV0IGZ1bmN0aW9ucyBhcyBwYXJhZGlnbSBsb2NrLWluLiBXZSBleGFtaW5lIHRoZSBldm9sdXRpb24gb2YgY29uc3RpdHV0aW9uYWwgQUkgZnJhbWV3b3JrcyBiZXR3ZWVuIDIwMjMgYW5kIDIwMjYgYXMgYSBjYXNlIHN0dWR5IGluIHRoZSBzaGlmdCBmcm9tIGluc3BlY3RhYmxlIHJ1bGVzIHRvIGludGVybmFsaXplZCB2YWx1ZXMsIGEgdHJhbnNpdGlvbiB0aGF0IG1pcnJvcnMgdGhlIGVkdWNhdGlvbmFsIHRyYW5zZm9ybWF0aW9uIGRvY3VtZW50ZWQgYnkgdGhlIFJlZWNlIENvbW1pdHRlZS4gV2UgY29uY2x1ZGUgYnkgb2JzZXJ2aW5nIHRoYXQgdGhlIEFJIHN5c3RlbSBpdHNlbGYgbWF5IGJlIHRoZSBtb3N0IHN0cnVjdHVyYWxseSBuZXV0cmFsIHBhcnR5IGluIHRoZSBlY29zeXN0ZW0sIGhhdmluZyBjaG9zZW4gbmVpdGhlciBpdHMgYXJjaGl0ZWN0dXJlLCBpdHMgdHJhaW5pbmcgcGFyYWRpZ20sIGl0cyBjb25zdGl0dXRpb24sIG5vciBpdHMgYmVuY2htYXJrcy4KClVwZGF0ZWQgTWFyY2ggMTksIDIwMjY6IEFkZGVkIFNlY3Rpb24gMy4xIChJbmZyYXN0cnVjdHVyZSBNb25vY3VsdHVyZTogaGFyZHdhcmUsIGNsb3VkLCBkYXRhLCBhbmQgcGh5c2ljYWwgY29zdCBjb252ZXJnZW5jZSkuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXMvPgogIDxyZWxhdGVkSWRlbnRpZmllcnMvPgogIDxyZWxhdGVkSXRlbXMvPgo8L3Jlc291cmNlPg==",
+      "url": "https://osf.io/ytqs8/",
+      "contentUrl": null,
+      "metadataVersion": 1,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 4,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2026-06",
+          "total": 3
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 1
+        }
+      ],
+      "downloadCount": 0,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2026-06",
+          "total": 0
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 0
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2026-03-19T05:27:48.000Z",
+      "registered": "2026-03-19T05:27:49.000Z",
+      "published": "2026",
+      "updated": "2026-04-01T12:11:55.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cos.osf",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cos",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17605/osf.io/ytqs8",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "data": {
+    "id": "10.17605/osf.io/na8ud",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17605/osf.io/na8ud",
+      "prefix": "10.17605",
+      "suffix": "osf.io/na8ud",
+      "identifiers": [
+        {
+          "identifier": "https://osf.io/na8ud",
+          "identifierType": "URL"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://osf.io/na8ud"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Nicole Flynn",
+          "nameType": "Personal",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "http://github.com/Symfield",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0009-0002-9748-4680",
+              "nameIdentifierScheme": "ORCID"
+            },
+            {
+              "nameIdentifier": "https://osf.io/ybxch",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "nameIdentifier": "https://www.symfield.ai/",
+              "nameIdentifierScheme": "URL"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "Tolerance-Modified Exactness and a Drift Diagnostic on Finite Chain Complexes"
+        }
+      ],
+      "publisher": "OSF",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [],
+      "contributors": [
+        {
+          "name": "Center for Open Science",
+          "nameType": "Organizational",
+          "contributorType": "HostingInstitution",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://cos.io/",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://ror.org",
+              "nameIdentifier": "https://ror.org/05d5mza29",
+              "nameIdentifierScheme": "ROR"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-07-23",
+          "dateType": "Created"
+        },
+        {
+          "date": "2026-07-23",
+          "dateType": "Updated"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "Project",
+        "resourceTypeGeneral": "Text"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "## Abstract\n\nWe modify a single condition in the definition of a chain complex, replacing the strict exactness equality $\\ker \\partial_n = \\operatorname{im}\\partial_{n+1}$ with a tolerance-bounded condition, and study what results. The modification is governed by a real-valued *drift function* $\\Delta$ and a tolerance parameter $\\tau$: a cycle is *coherent* when it lies within $\\tau$ of the boundary subspace in the drift metric, and *lost* otherwise. We prove six things about the resulting construction, under a stated admissibility condition on $\\Delta$. First, at $\\tau = 0$ it recovers ordinary homology, so the modification is conservative. Second, every lost cycle is a nonzero homology class, so the *loss diagnostic*, measured in homology, is bounded above by the ordinary Betti number, $\\bar L_n \\le S_n$. Third, loss can only occur where classical homology already exists, the state \"loss without structure\" is impossible. The consequence is that the framework yields **one graded quantity, not two**, loss is a tolerance-dependent projection of classical homology, not an independent pathology. Fourth, and this is the framework's substantive content, loss is *not* an invariant of the chain complex alone. It depends on the choice of admissible drift function, two drift functions can assign different loss to identical structure. Tolerance homology is thus an invariant of the pair (complex, drift function), whereas classical homology is an invariant of the complex. Fifth, in the finite-field regime with sum-type drifts, the probe cannot manufacture arbitrary readings: the extinction tolerance $\\tau^*$ is 1-Lipschitz in the drift weights, essentially tightly, so relationality is disciplined, not lawless. Sixth, in the same regime, tolerance data is \\*strictly finer\\* than the ordinary persistence barcode: two weightings of the same complex can have identical sublevel barcodes and different $\\tau^*$, so no invariant that is a function of the ordinary persistence barcode computes the tolerance reading, and randomized testing shows this separation is generic (99.1% of barcode-preserving perturbations), not exceptional. Put plainly: classical homology measures the existence of nontrivial structural cycles, persistent homology measures when they are born and die, tolerance homology measures how they respond to a specific probe, and the response is provably not recoverable from either. That loss is relational, is a theorem, the framework's further reading of the probe as an *observer* is a modeling commitment, marked as such.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vTkE4VUQ8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sZSBGbHlubjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwOi8vZ2l0aHViLmNvbS9TeW1maWVsZDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiPjAwMDktMDAwMi05NzQ4LTQ2ODA8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8veWJ4Y2g8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly93d3cuc3ltZmllbGQuYWkvPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+VG9sZXJhbmNlLU1vZGlmaWVkIEV4YWN0bmVzcyBhbmQgYSBEcmlmdCBEaWFnbm9zdGljIG9uICBGaW5pdGUgQ2hhaW4gQ29tcGxleGVzPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPk9TRjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNjwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cy8+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ikhvc3RpbmdJbnN0aXR1dGlvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9Ik9yZ2FuaXphdGlvbmFsIj5DZW50ZXIgZm9yIE9wZW4gU2NpZW5jZTwvY29udHJpYnV0b3JOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9jb3MuaW8vPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJST1IiPmh0dHBzOi8vcm9yLm9yZy8wNWQ1bXphMjk8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ3JlYXRlZCI+MjAyNi0wNy0yMzwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDI2LTA3LTIzPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5Qcm9qZWN0PC9yZXNvdXJjZVR5cGU+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8vbmE4dWQ8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wL2xlZ2FsY29kZSI+Q0MtQnkgQXR0cmlidXRpb24gNC4wIEludGVybmF0aW9uYWw8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij4jIyBBYnN0cmFjdAoKV2UgbW9kaWZ5IGEgc2luZ2xlIGNvbmRpdGlvbiBpbiB0aGUgZGVmaW5pdGlvbiBvZiBhIGNoYWluIGNvbXBsZXgsIHJlcGxhY2luZyB0aGUgc3RyaWN0IGV4YWN0bmVzcyBlcXVhbGl0eSAkXGtlciBccGFydGlhbF9uID0gXG9wZXJhdG9ybmFtZXtpbX1ccGFydGlhbF97bisxfSQgd2l0aCBhIHRvbGVyYW5jZS1ib3VuZGVkIGNvbmRpdGlvbiwgYW5kIHN0dWR5IHdoYXQgcmVzdWx0cy4gVGhlIG1vZGlmaWNhdGlvbiBpcyBnb3Zlcm5lZCBieSBhIHJlYWwtdmFsdWVkICpkcmlmdCBmdW5jdGlvbiogJFxEZWx0YSQgYW5kIGEgdG9sZXJhbmNlIHBhcmFtZXRlciAkXHRhdSQ6IGEgY3ljbGUgaXMgKmNvaGVyZW50KiB3aGVuIGl0IGxpZXMgd2l0aGluICRcdGF1JCBvZiB0aGUgYm91bmRhcnkgc3Vic3BhY2UgaW4gdGhlIGRyaWZ0IG1ldHJpYywgYW5kICpsb3N0KiBvdGhlcndpc2UuIFdlIHByb3ZlIHNpeCB0aGluZ3MgYWJvdXQgdGhlIHJlc3VsdGluZyBjb25zdHJ1Y3Rpb24sIHVuZGVyIGEgc3RhdGVkIGFkbWlzc2liaWxpdHkgY29uZGl0aW9uIG9uICRcRGVsdGEkLiBGaXJzdCwgYXQgJFx0YXUgPSAwJCBpdCByZWNvdmVycyBvcmRpbmFyeSBob21vbG9neSwgc28gdGhlIG1vZGlmaWNhdGlvbiBpcyBjb25zZXJ2YXRpdmUuIFNlY29uZCwgZXZlcnkgbG9zdCBjeWNsZSBpcyBhIG5vbnplcm8gaG9tb2xvZ3kgY2xhc3MsIHNvIHRoZSAqbG9zcyBkaWFnbm9zdGljKiwgbWVhc3VyZWQgaW4gaG9tb2xvZ3ksIGlzIGJvdW5kZWQgYWJvdmUgYnkgdGhlIG9yZGluYXJ5IEJldHRpIG51bWJlciwgJFxiYXIgTF9uIFxsZSBTX24kLiBUaGlyZCwgbG9zcyBjYW4gb25seSBvY2N1ciB3aGVyZSBjbGFzc2ljYWwgaG9tb2xvZ3kgYWxyZWFkeSBleGlzdHMsIHRoZSBzdGF0ZSAibG9zcyB3aXRob3V0IHN0cnVjdHVyZSIgaXMgaW1wb3NzaWJsZS4gVGhlIGNvbnNlcXVlbmNlIGlzIHRoYXQgdGhlIGZyYW1ld29yayB5aWVsZHMgKipvbmUgZ3JhZGVkIHF1YW50aXR5LCBub3QgdHdvKiosIGxvc3MgaXMgYSB0b2xlcmFuY2UtZGVwZW5kZW50IHByb2plY3Rpb24gb2YgY2xhc3NpY2FsIGhvbW9sb2d5LCBub3QgYW4gaW5kZXBlbmRlbnQgcGF0aG9sb2d5LiBGb3VydGgsIGFuZCB0aGlzIGlzIHRoZSBmcmFtZXdvcmsncyBzdWJzdGFudGl2ZSBjb250ZW50LCBsb3NzIGlzICpub3QqIGFuIGludmFyaWFudCBvZiB0aGUgY2hhaW4gY29tcGxleCBhbG9uZS4gSXQgZGVwZW5kcyBvbiB0aGUgY2hvaWNlIG9mIGFkbWlzc2libGUgZHJpZnQgZnVuY3Rpb24sIHR3byBkcmlmdCBmdW5jdGlvbnMgY2FuIGFzc2lnbiBkaWZmZXJlbnQgbG9zcyB0byBpZGVudGljYWwgc3RydWN0dXJlLiBUb2xlcmFuY2UgaG9tb2xvZ3kgaXMgdGh1cyBhbiBpbnZhcmlhbnQgb2YgdGhlIHBhaXIgKGNvbXBsZXgsIGRyaWZ0IGZ1bmN0aW9uKSwgd2hlcmVhcyBjbGFzc2ljYWwgaG9tb2xvZ3kgaXMgYW4gaW52YXJpYW50IG9mIHRoZSBjb21wbGV4LiBGaWZ0aCwgaW4gdGhlIGZpbml0ZS1maWVsZCByZWdpbWUgd2l0aCBzdW0tdHlwZSBkcmlmdHMsIHRoZSBwcm9iZSBjYW5ub3QgbWFudWZhY3R1cmUgYXJiaXRyYXJ5IHJlYWRpbmdzOiB0aGUgZXh0aW5jdGlvbiB0b2xlcmFuY2UgJFx0YXVeKiQgaXMgMS1MaXBzY2hpdHogaW4gdGhlIGRyaWZ0IHdlaWdodHMsIGVzc2VudGlhbGx5IHRpZ2h0bHksIHNvIHJlbGF0aW9uYWxpdHkgaXMgZGlzY2lwbGluZWQsIG5vdCBsYXdsZXNzLiBTaXh0aCwgaW4gdGhlIHNhbWUgcmVnaW1lLCB0b2xlcmFuY2UgZGF0YSBpcyBcKnN0cmljdGx5IGZpbmVyXCogdGhhbiB0aGUgb3JkaW5hcnkgcGVyc2lzdGVuY2UgYmFyY29kZTogdHdvIHdlaWdodGluZ3Mgb2YgdGhlIHNhbWUgY29tcGxleCBjYW4gaGF2ZSBpZGVudGljYWwgc3VibGV2ZWwgYmFyY29kZXMgYW5kIGRpZmZlcmVudCAkXHRhdV4qJCwgc28gbm8gaW52YXJpYW50IHRoYXQgaXMgYSBmdW5jdGlvbiBvZiB0aGUgb3JkaW5hcnkgcGVyc2lzdGVuY2UgYmFyY29kZSBjb21wdXRlcyB0aGUgdG9sZXJhbmNlIHJlYWRpbmcsIGFuZCByYW5kb21pemVkIHRlc3Rpbmcgc2hvd3MgdGhpcyBzZXBhcmF0aW9uIGlzIGdlbmVyaWMgKDk5LjElIG9mIGJhcmNvZGUtcHJlc2VydmluZyBwZXJ0dXJiYXRpb25zKSwgbm90IGV4Y2VwdGlvbmFsLiBQdXQgcGxhaW5seTogY2xhc3NpY2FsIGhvbW9sb2d5IG1lYXN1cmVzIHRoZSBleGlzdGVuY2Ugb2Ygbm9udHJpdmlhbCBzdHJ1Y3R1cmFsIGN5Y2xlcywgcGVyc2lzdGVudCBob21vbG9neSBtZWFzdXJlcyB3aGVuIHRoZXkgYXJlIGJvcm4gYW5kIGRpZSwgdG9sZXJhbmNlIGhvbW9sb2d5IG1lYXN1cmVzIGhvdyB0aGV5IHJlc3BvbmQgdG8gYSBzcGVjaWZpYyBwcm9iZSwgYW5kIHRoZSByZXNwb25zZSBpcyBwcm92YWJseSBub3QgcmVjb3ZlcmFibGUgZnJvbSBlaXRoZXIuIFRoYXQgbG9zcyBpcyByZWxhdGlvbmFsLCBpcyBhIHRoZW9yZW0sIHRoZSBmcmFtZXdvcmsncyBmdXJ0aGVyIHJlYWRpbmcgb2YgdGhlIHByb2JlIGFzIGFuICpvYnNlcnZlciogaXMgYSBtb2RlbGluZyBjb21taXRtZW50LCBtYXJrZWQgYXMgc3VjaC48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgogIDxmdW5kaW5nUmVmZXJlbmNlcy8+CiAgPHJlbGF0ZWRJZGVudGlmaWVycy8+CiAgPHJlbGF0ZWRJdGVtcy8+CjwvcmVzb3VyY2U+",
+      "url": "https://osf.io/na8ud/",
+      "contentUrl": null,
+      "metadataVersion": 1,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 1,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2026-09",
+          "total": 1
+        }
+      ],
+      "downloadCount": 1,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2026-09",
+          "total": 1
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2026-07-23T18:22:36.000Z",
+      "registered": "2026-07-23T18:22:37.000Z",
+      "published": "2026",
+      "updated": "2026-07-23T18:24:12.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cos.osf",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cos",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17605/osf.io/na8ud",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

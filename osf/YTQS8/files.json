@@ -1,0 +1,38 @@
+[
+  {
+    "name": "The Mirror Grid_ One Paradigm, Two Flags, Zero Conceptual Departure.pdf",
+    "osf_file_id": "69bb8a15a9ac47b1d93aa1f8",
+    "path": "/The Mirror Grid_ One Paradigm, Two Flags, Zero Conceptual Departure.pdf",
+    "date_created": "2026-03-19T05:31:01.263010Z",
+    "date_modified": "2026-03-20T03:33:53.510632",
+    "versions": [
+      {
+        "version": "3",
+        "file": "The Mirror Grid_ One Paradigm_ Two Flags_ Zero Conceptual Departure.v3.pdf",
+        "size": 478271,
+        "date_created": "2026-03-20T03:33:53.510632",
+        "sha256": "7dd47471287ec59a00c202539201350a9a2bfdba3d706f24c929cafc35524a40",
+        "osf_hashes": null,
+        "downloaded": true
+      },
+      {
+        "version": "2",
+        "file": "The Mirror Grid_ One Paradigm_ Two Flags_ Zero Conceptual Departure.v2.pdf",
+        "size": 470256,
+        "date_created": "2026-03-19T22:28:51.861754",
+        "sha256": "e0ed427d96125554f8e1be42d0b746d13794bc58c1863160f212001b3e538c84",
+        "osf_hashes": null,
+        "downloaded": true
+      },
+      {
+        "version": "1",
+        "file": "The Mirror Grid_ One Paradigm_ Two Flags_ Zero Conceptual Departure.v1.pdf",
+        "size": 440836,
+        "date_created": "2026-03-19T05:31:01.263010",
+        "sha256": "3032a87023864c37733515cd9d0e114811e90478e10d5e6ce318b5d77ee5c4aa",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  }
+]

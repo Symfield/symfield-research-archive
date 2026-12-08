@@ -1,0 +1,321 @@
+{
+  "data": {
+    "id": "10.17605/osf.io/w6q4v",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17605/osf.io/w6q4v",
+      "prefix": "10.17605",
+      "suffix": "osf.io/w6q4v",
+      "identifiers": [
+        {
+          "identifier": "https://osf.io/w6q4v",
+          "identifierType": "URL"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://osf.io/w6q4v"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Nicole Flynn",
+          "nameType": "Personal",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "http://github.com/Symfield",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0009-0002-9748-4680",
+              "nameIdentifierScheme": "ORCID"
+            },
+            {
+              "nameIdentifier": "https://osf.io/ybxch",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "nameIdentifier": "https://www.symfield.ai/",
+              "nameIdentifierScheme": "URL"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "Peter Thiel, Palantir, and the Antichrist Problem"
+        }
+      ],
+      "publisher": "OSF",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "Organization Development",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Political Theory",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Other Political Science",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Ethics and Political Philosophy",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Philosophy",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Religious Thought, Theology and Philosophy of Religion",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Science and Technology Studies",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Models and Methods",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Religion",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Arts and Humanities",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Political Science",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Epistemology",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Social and Behavioral Sciences",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "AI weapons"
+        },
+        {
+          "subject": "Antichrist"
+        },
+        {
+          "subject": "Ashby"
+        },
+        {
+          "subject": "Carl Schmitt"
+        },
+        {
+          "subject": "Earth system"
+        },
+        {
+          "subject": "HITL"
+        },
+        {
+          "subject": "Palantir"
+        },
+        {
+          "subject": "Peter Thiel"
+        },
+        {
+          "subject": "Project Maven"
+        },
+        {
+          "subject": "René Girard"
+        },
+        {
+          "subject": "autopoiesis"
+        },
+        {
+          "subject": "christianity"
+        },
+        {
+          "subject": "cybernetics"
+        },
+        {
+          "subject": "data integration"
+        },
+        {
+          "subject": "decision field"
+        },
+        {
+          "subject": "human in the loop"
+        },
+        {
+          "subject": "katechon"
+        },
+        {
+          "subject": "mimetic theory"
+        },
+        {
+          "subject": "political theology"
+        },
+        {
+          "subject": "post-biological"
+        },
+        {
+          "subject": "predictive policing"
+        },
+        {
+          "subject": "privileged observer"
+        },
+        {
+          "subject": "surveillance"
+        },
+        {
+          "subject": "technocracy"
+        },
+        {
+          "subject": "transformation"
+        },
+        {
+          "subject": "transhumanism"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Center for Open Science",
+          "nameType": "Organizational",
+          "contributorType": "HostingInstitution",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://cos.io/",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://ror.org",
+              "nameIdentifier": "https://ror.org/05d5mza29",
+              "nameIdentifierScheme": "ROR"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-08-31",
+          "dateType": "Created"
+        },
+        {
+          "date": "2026-09-04",
+          "dateType": "Updated"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "Project",
+        "resourceTypeGeneral": "Text"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "Every position in this debate, Thiel's included, rests on two words used as if they were understood: biology and technology. Neither is.\n\nThere is no agreed definition of life. NASA's working definition, a self-sustaining chemical system capable of Darwinian evolution, is a convenience for instruments, not an account of what life is. Schrödinger's is thermodynamic; a system that holds itself away from equilibrium by feeding on order. Maturana and Varela's is autopoiesis; a system that produces the components that produce it. Prigogine's dissipative-structure view treats life as one class of the patterns that Earth's energy gradients throw off, not a separate kind of thing at all. Hundreds of definitions have been published and the reviews of them say plainly that they do not converge. 2 \"Biology\" names a discipline and a collection of observed cases. It does not name an understood object.\n\nThe same is true of technology, in a stronger form. Technology is not reducible to human intention; the self-organizing tendencies it channels are older than life. 3 But neither has it achieved independence from the biological, material, and institutional assemblages through which it is produced. The channeling still runs through organisms, and, as Butler saw in 1872, humans may be part of the machines' reproductive system. Their reproduction is real, but it is not independent.\n\nPhysics supplies a third case. Quantum mechanics is the most successful theory ever constructed, and its practitioners do not agree on what it says; surveys of working physicists find no majority for any interpretation of the measurement problem. 4 The largest quantum programs in the field's history are building computers on a formalism whose meaning its builders have not resolved. The apparatus does not wait for the definition. It selects the part that can be engineered and proceeds, and the unresolved part is filed as philosophy.\n\nSo the pattern holds across all three terms. Life, technology, and the physics beneath both are known by what they do under Earth's conditions and by what the human apparatus can make of them, not by what they are. The definitions do not converge. What if there are things we cannot know because we lack the senses to perceive them, the tools to measure them, or the language to hold them? What if the limit is not one we will someday cross, but a constitutive feature of being what we are? Our representations are products of what we can transduce; we ourselves are formed within everything that exceeds those representations, whether known or not.\n\nAll files verified 09/04/2026",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vVzZRNFY8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sZSBGbHlubjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwOi8vZ2l0aHViLmNvbS9TeW1maWVsZDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiPjAwMDktMDAwMi05NzQ4LTQ2ODA8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8veWJ4Y2g8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly93d3cuc3ltZmllbGQuYWkvPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+UGV0ZXIgVGhpZWwsIFBhbGFudGlyLCBhbmQgdGhlIEFudGljaHJpc3QgUHJvYmxlbTwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5PU0Y8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPk9yZ2FuaXphdGlvbiBEZXZlbG9wbWVudDwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+UG9saXRpY2FsIFRoZW9yeTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+T3RoZXIgUG9saXRpY2FsIFNjaWVuY2U8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPkV0aGljcyBhbmQgUG9saXRpY2FsIFBoaWxvc29waHk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPlBoaWxvc29waHk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPlJlbGlnaW91cyBUaG91Z2h0LCBUaGVvbG9neSBhbmQgUGhpbG9zb3BoeSBvZiBSZWxpZ2lvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+U2NpZW5jZSBhbmQgVGVjaG5vbG9neSBTdHVkaWVzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5Nb2RlbHMgYW5kIE1ldGhvZHM8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPlJlbGlnaW9uPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5BcnRzIGFuZCBIdW1hbml0aWVzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5Qb2xpdGljYWwgU2NpZW5jZTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+RXBpc3RlbW9sb2d5PC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5Tb2NpYWwgYW5kIEJlaGF2aW9yYWwgU2NpZW5jZXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5BSSB3ZWFwb25zPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+QW50aWNocmlzdDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkFzaGJ5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+Q2FybCBTY2htaXR0PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+RWFydGggc3lzdGVtPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+SElUTDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PlBhbGFudGlyPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+UGV0ZXIgVGhpZWw8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5Qcm9qZWN0IE1hdmVuPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+UmVuw6kgR2lyYXJkPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+YXV0b3BvaWVzaXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5jaHJpc3RpYW5pdHk8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5jeWJlcm5ldGljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PmRhdGEgaW50ZWdyYXRpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdD5kZWNpc2lvbiBmaWVsZDwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pmh1bWFuIGluIHRoZSBsb29wPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+a2F0ZWNob248L3N1YmplY3Q+CiAgICA8c3ViamVjdD5taW1ldGljIHRoZW9yeTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnBvbGl0aWNhbCB0aGVvbG9neTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnBvc3QtYmlvbG9naWNhbDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnByZWRpY3RpdmUgcG9saWNpbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5wcml2aWxlZ2VkIG9ic2VydmVyPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+c3VydmVpbGxhbmNlPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+dGVjaG5vY3JhY3k8L3N1YmplY3Q+CiAgICA8c3ViamVjdD50cmFuc2Zvcm1hdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnRyYW5zaHVtYW5pc208L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8Y29udHJpYnV0b3JzPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iSG9zdGluZ0luc3RpdHV0aW9uIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iT3JnYW5pemF0aW9uYWwiPkNlbnRlciBmb3IgT3BlbiBTY2llbmNlPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwczovL2Nvcy5pby88L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlJPUiI+aHR0cHM6Ly9yb3Iub3JnLzA1ZDVtemEyOTwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDI2LTA4LTMxPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjYtMDktMDQ8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPlByb2plY3Q8L3Jlc291cmNlVHlwZT4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iVVJMIj5odHRwczovL29zZi5pby93NnE0djwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvbGVnYWxjb2RlIj5DQy1CeSBBdHRyaWJ1dGlvbiA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPkV2ZXJ5IHBvc2l0aW9uIGluIHRoaXMgZGViYXRlLCBUaGllbCdzIGluY2x1ZGVkLCByZXN0cyBvbiB0d28gd29yZHMgdXNlZCBhcyBpZiB0aGV5IHdlcmUgdW5kZXJzdG9vZDogYmlvbG9neSBhbmQgdGVjaG5vbG9neS4gTmVpdGhlciBpcy4KClRoZXJlIGlzIG5vIGFncmVlZCBkZWZpbml0aW9uIG9mIGxpZmUuIE5BU0EncyB3b3JraW5nIGRlZmluaXRpb24sIGEgc2VsZi1zdXN0YWluaW5nIGNoZW1pY2FsIHN5c3RlbSBjYXBhYmxlIG9mIERhcndpbmlhbiBldm9sdXRpb24sIGlzIGEgY29udmVuaWVuY2UgZm9yIGluc3RydW1lbnRzLCBub3QgYW4gYWNjb3VudCBvZiB3aGF0IGxpZmUgaXMuIFNjaHLDtmRpbmdlcidzIGlzIHRoZXJtb2R5bmFtaWM7IGEgc3lzdGVtIHRoYXQgaG9sZHMgaXRzZWxmIGF3YXkgZnJvbSBlcXVpbGlicml1bSBieSBmZWVkaW5nIG9uIG9yZGVyLiBNYXR1cmFuYSBhbmQgVmFyZWxhJ3MgaXMgYXV0b3BvaWVzaXM7IGEgc3lzdGVtIHRoYXQgcHJvZHVjZXMgdGhlIGNvbXBvbmVudHMgdGhhdCBwcm9kdWNlIGl0LiBQcmlnb2dpbmUncyBkaXNzaXBhdGl2ZS1zdHJ1Y3R1cmUgdmlldyB0cmVhdHMgbGlmZSBhcyBvbmUgY2xhc3Mgb2YgdGhlIHBhdHRlcm5zIHRoYXQgRWFydGgncyBlbmVyZ3kgZ3JhZGllbnRzIHRocm93IG9mZiwgbm90IGEgc2VwYXJhdGUga2luZCBvZiB0aGluZyBhdCBhbGwuIEh1bmRyZWRzIG9mIGRlZmluaXRpb25zIGhhdmUgYmVlbiBwdWJsaXNoZWQgYW5kIHRoZSByZXZpZXdzIG9mIHRoZW0gc2F5IHBsYWlubHkgdGhhdCB0aGV5IGRvIG5vdCBjb252ZXJnZS4gMiAiQmlvbG9neSIgbmFtZXMgYSBkaXNjaXBsaW5lIGFuZCBhIGNvbGxlY3Rpb24gb2Ygb2JzZXJ2ZWQgY2FzZXMuIEl0IGRvZXMgbm90IG5hbWUgYW4gdW5kZXJzdG9vZCBvYmplY3QuCgpUaGUgc2FtZSBpcyB0cnVlIG9mIHRlY2hub2xvZ3ksIGluIGEgc3Ryb25nZXIgZm9ybS4gVGVjaG5vbG9neSBpcyBub3QgcmVkdWNpYmxlIHRvIGh1bWFuIGludGVudGlvbjsgdGhlIHNlbGYtb3JnYW5pemluZyB0ZW5kZW5jaWVzIGl0IGNoYW5uZWxzIGFyZSBvbGRlciB0aGFuIGxpZmUuIDMgQnV0IG5laXRoZXIgaGFzIGl0IGFjaGlldmVkIGluZGVwZW5kZW5jZSBmcm9tIHRoZSBiaW9sb2dpY2FsLCBtYXRlcmlhbCwgYW5kIGluc3RpdHV0aW9uYWwgYXNzZW1ibGFnZXMgdGhyb3VnaCB3aGljaCBpdCBpcyBwcm9kdWNlZC4gVGhlIGNoYW5uZWxpbmcgc3RpbGwgcnVucyB0aHJvdWdoIG9yZ2FuaXNtcywgYW5kLCBhcyBCdXRsZXIgc2F3IGluIDE4NzIsIGh1bWFucyBtYXkgYmUgcGFydCBvZiB0aGUgbWFjaGluZXMnIHJlcHJvZHVjdGl2ZSBzeXN0ZW0uIFRoZWlyIHJlcHJvZHVjdGlvbiBpcyByZWFsLCBidXQgaXQgaXMgbm90IGluZGVwZW5kZW50LgoKUGh5c2ljcyBzdXBwbGllcyBhIHRoaXJkIGNhc2UuIFF1YW50dW0gbWVjaGFuaWNzIGlzIHRoZSBtb3N0IHN1Y2Nlc3NmdWwgdGhlb3J5IGV2ZXIgY29uc3RydWN0ZWQsIGFuZCBpdHMgcHJhY3RpdGlvbmVycyBkbyBub3QgYWdyZWUgb24gd2hhdCBpdCBzYXlzOyBzdXJ2ZXlzIG9mIHdvcmtpbmcgcGh5c2ljaXN0cyBmaW5kIG5vIG1ham9yaXR5IGZvciBhbnkgaW50ZXJwcmV0YXRpb24gb2YgdGhlIG1lYXN1cmVtZW50IHByb2JsZW0uIDQgVGhlIGxhcmdlc3QgcXVhbnR1bSBwcm9ncmFtcyBpbiB0aGUgZmllbGQncyBoaXN0b3J5IGFyZSBidWlsZGluZyBjb21wdXRlcnMgb24gYSBmb3JtYWxpc20gd2hvc2UgbWVhbmluZyBpdHMgYnVpbGRlcnMgaGF2ZSBub3QgcmVzb2x2ZWQuIFRoZSBhcHBhcmF0dXMgZG9lcyBub3Qgd2FpdCBmb3IgdGhlIGRlZmluaXRpb24uIEl0IHNlbGVjdHMgdGhlIHBhcnQgdGhhdCBjYW4gYmUgZW5naW5lZXJlZCBhbmQgcHJvY2VlZHMsIGFuZCB0aGUgdW5yZXNvbHZlZCBwYXJ0IGlzIGZpbGVkIGFzIHBoaWxvc29waHkuCgpTbyB0aGUgcGF0dGVybiBob2xkcyBhY3Jvc3MgYWxsIHRocmVlIHRlcm1zLiBMaWZlLCB0ZWNobm9sb2d5LCBhbmQgdGhlIHBoeXNpY3MgYmVuZWF0aCBib3RoIGFyZSBrbm93biBieSB3aGF0IHRoZXkgZG8gdW5kZXIgRWFydGgncyBjb25kaXRpb25zIGFuZCBieSB3aGF0IHRoZSBodW1hbiBhcHBhcmF0dXMgY2FuIG1ha2Ugb2YgdGhlbSwgbm90IGJ5IHdoYXQgdGhleSBhcmUuIFRoZSBkZWZpbml0aW9ucyBkbyBub3QgY29udmVyZ2UuIFdoYXQgaWYgdGhlcmUgYXJlIHRoaW5ncyB3ZSBjYW5ub3Qga25vdyBiZWNhdXNlIHdlIGxhY2sgdGhlIHNlbnNlcyB0byBwZXJjZWl2ZSB0aGVtLCB0aGUgdG9vbHMgdG8gbWVhc3VyZSB0aGVtLCBvciB0aGUgbGFuZ3VhZ2UgdG8gaG9sZCB0aGVtPyBXaGF0IGlmIHRoZSBsaW1pdCBpcyBub3Qgb25lIHdlIHdpbGwgc29tZWRheSBjcm9zcywgYnV0IGEgY29uc3RpdHV0aXZlIGZlYXR1cmUgb2YgYmVpbmcgd2hhdCB3ZSBhcmU/IE91ciByZXByZXNlbnRhdGlvbnMgYXJlIHByb2R1Y3RzIG9mIHdoYXQgd2UgY2FuIHRyYW5zZHVjZTsgd2Ugb3Vyc2VsdmVzIGFyZSBmb3JtZWQgd2l0aGluIGV2ZXJ5dGhpbmcgdGhhdCBleGNlZWRzIHRob3NlIHJlcHJlc2VudGF0aW9ucywgd2hldGhlciBrbm93biBvciBub3QuCgpBbGwgZmlsZXMgdmVyaWZpZWQgMDkvMDQvMjAyNjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPGZ1bmRpbmdSZWZlcmVuY2VzLz4KICA8cmVsYXRlZElkZW50aWZpZXJzLz4KICA8cmVsYXRlZEl0ZW1zLz4KPC9yZXNvdXJjZT4=",
+      "url": "https://osf.io/w6q4v/",
+      "contentUrl": null,
+      "metadataVersion": 3,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 7,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2026-09",
+          "total": 7
+        }
+      ],
+      "downloadCount": 0,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2026-09",
+          "total": 0
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2026-08-31T20:34:43.000Z",
+      "registered": "2026-08-31T20:34:44.000Z",
+      "published": "2026",
+      "updated": "2026-09-04T20:34:24.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cos.osf",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cos",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17605/osf.io/w6q4v",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

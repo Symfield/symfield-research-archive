@@ -1,0 +1,38 @@
+[
+  {
+    "name": "The Symfield Navier–Stokes (SNS) Framework v0.3 Mathematical Foundations and Initial Theorems.pdf",
+    "osf_file_id": "6a593eb1991b34a51d9b6697",
+    "path": "/The Symfield Navier–Stokes (SNS) Framework v0.3 Mathematical Foundations and Initial Theorems.pdf",
+    "date_created": "2026-07-16T20:27:29.977374Z",
+    "date_modified": "2026-07-16T20:27:29.977374",
+    "versions": [
+      {
+        "version": "1",
+        "file": "The Symfield Navier_Stokes (SNS) Framework v0.3 Mathematical Foundations and Initial Theorems.pdf",
+        "size": 1933307,
+        "date_created": "2026-07-16T20:27:29.977374",
+        "sha256": "a1e1db201fdc7a94a91021d340d26b7926c4451e8ef4b711bf08c017f36d20bc",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  },
+  {
+    "name": "Symfield Navier–Stokes (SNS)vR3, Relational State Sufficiency, Structured Compression, and Information Activation.pdf",
+    "osf_file_id": "6b0f07b92f37ef2126248ebf",
+    "path": "/Symfield Navier–Stokes (SNS)vR3, Relational State Sufficiency, Structured Compression, and Information Activation.pdf",
+    "date_created": "2026-12-01T17:45:29.619707Z",
+    "date_modified": "2026-12-01T17:45:29.619707",
+    "versions": [
+      {
+        "version": "1",
+        "file": "Symfield Navier_Stokes (SNS)vR3_ Relational State Sufficiency_ Structured Compression_ and Information Activation.pdf",
+        "size": 808645,
+        "date_created": "2026-12-01T17:45:29.619707",
+        "sha256": "3776a274d6624da972e634112f30c00a7d2f7aa0e80f4cd9b80a69995763ab58",
+        "osf_hashes": null,
+        "downloaded": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,267 @@
+{
+  "data": {
+    "id": "10.17605/osf.io/6n9et",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17605/osf.io/6n9et",
+      "prefix": "10.17605",
+      "suffix": "osf.io/6n9et",
+      "identifiers": [
+        {
+          "identifier": "https://osf.io/6n9et",
+          "identifierType": "URL"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://osf.io/6n9et"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Nicole Flynn",
+          "nameType": "Personal",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "http://github.com/Symfield",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0009-0002-9748-4680",
+              "nameIdentifierScheme": "ORCID"
+            },
+            {
+              "nameIdentifier": "https://osf.io/ybxch",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "nameIdentifier": "https://www.symfield.ai/",
+              "nameIdentifierScheme": "URL"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "The Symfield Navier–Stokes (SNS) Framework v0.3: Mathematical Foundations and Initial Theorems"
+        }
+      ],
+      "publisher": "OSF",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "Partial Differential Equations",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Plasma and Beam Physics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Analysis",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Physical Sciences and Mathematics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Applied Mathematics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Mathematics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Physics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Fluid Dynamics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Galerkin method"
+        },
+        {
+          "subject": "Navier–Stokes"
+        },
+        {
+          "subject": "Volterra integral equations"
+        },
+        {
+          "subject": "energy methods"
+        },
+        {
+          "subject": "falsifiability"
+        },
+        {
+          "subject": "geometric fluid dynamics"
+        },
+        {
+          "subject": "magnetohydrodynamics"
+        },
+        {
+          "subject": "memory kernels"
+        },
+        {
+          "subject": "plasma physics"
+        },
+        {
+          "subject": "viscoelasticity"
+        },
+        {
+          "subject": "weak solutions"
+        },
+        {
+          "subject": "weak–strong uniqueness"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Center for Open Science",
+          "nameType": "Organizational",
+          "contributorType": "HostingInstitution",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://cos.io/",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://ror.org",
+              "nameIdentifier": "https://ror.org/05d5mza29",
+              "nameIdentifierScheme": "ROR"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-07-16",
+          "dateType": "Created"
+        },
+        {
+          "date": "2026-12-01",
+          "dateType": "Updated"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "Project",
+        "resourceTypeGeneral": "Text"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [],
+      "descriptions": [
+        {
+          "description": "RESEARCH UPDATE | DECEMBER 2026\n\nSymfield Navier–Stokes (SNS) has advanced through ten analytical and computational investigations examining the relationships between internal configuration, historical dependence, observable evolution, and instability.\n\nMATHEMATICAL DEVELOPMENTS\n\nThe updated research presents findings in anchor-based observability, information activation, relational state sufficiency, structured compression, exact cancellation identities, conditional energy estimates, phase-dependent compression behavior, and compression-driven instability.\n\nIMPLEMENTATION AND APPLICATION\n\nThe accompanying document consolidates the principal mathematical findings, refines the research position established in v0.3, identifies outstanding analytical problems, and provides an implementation guide for constructing and investigating individual SNS realizations. Prospective applications include materials science, fluid dynamics, plasma physics, and aerospace.\n\nCONTINUED DEVELOPMENT\n\nSymfield continues to investigate phase-state as an organizing primitive, the preservation of consequential information through transition, and the development of physically grounded mathematical realizations.\n\nRESEARCH METHODOLOGY\n\nMathematical development, computational experimentation, and technical review were conducted through an AI-assisted research methodology involving ChatGPT, Claude, and Grok. Independent human mathematical review remains outstanding.\n\nThe mathematical specification, experimental record, and executable implementations are provided to facilitate examination, reproduction, and further development.\n\nSymfield invites researchers to construct, modify, and test the mathematics.\n\n\n***\n\nWe formulate a class of memory-coupled generalizations of the incompressible Navier–Stokes equations in which the state variable is a section of a vector bundle over a closed Riemannian 3-manifold (the fiber dimension need not equal that of the base), transported by an anchor field and governed by maintenance, compression, memory, and coupling operators. Under structural hypotheses (H1)–(H7), we establish a conditional energy estimate, prove local existence of weak solutions via a Galerkin–Volterra construction, recover the pressure in the untwisted case, establish weak–strong uniqueness when the compression coefficient vanishes, and obtain unconditional uniqueness for two-dimensional realizations. The classical incompressible Navier–Stokes system is recovered exactly as a realization. We identify a new λ-dependent obstruction to weak–strong uniqueness generated by the compression nonlinearity, extending the classical two-dimensional/three-dimensional dichotomy. We specify a falsifiable validation protocol against public plasma datasets (JET, PSP/SDO, THEMIS/SuperMAG) with explicit acceptance and rejection criteria. No empirical validation is claimed; the framework is specified precisely enough to be falsified.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vNk45RVQ8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sZSBGbHlubjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwOi8vZ2l0aHViLmNvbS9TeW1maWVsZDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiPjAwMDktMDAwMi05NzQ4LTQ2ODA8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8veWJ4Y2g8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly93d3cuc3ltZmllbGQuYWkvPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+VGhlIFN5bWZpZWxkIE5hdmllcuKAk1N0b2tlcyAoU05TKSBGcmFtZXdvcmsgdjAuMzogTWF0aGVtYXRpY2FsIEZvdW5kYXRpb25zIGFuZCBJbml0aWFsIFRoZW9yZW1zPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPk9TRjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNjwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+UGFydGlhbCBEaWZmZXJlbnRpYWwgRXF1YXRpb25zPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5QbGFzbWEgYW5kIEJlYW0gUGh5c2ljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+QW5hbHlzaXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPlBoeXNpY2FsIFNjaWVuY2VzIGFuZCBNYXRoZW1hdGljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+QXBwbGllZCBNYXRoZW1hdGljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+TWF0aGVtYXRpY3M8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPlBoeXNpY3M8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPkZsdWlkIER5bmFtaWNzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+R2FsZXJraW4gbWV0aG9kPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+TmF2aWVy4oCTU3Rva2VzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+Vm9sdGVycmEgaW50ZWdyYWwgZXF1YXRpb25zPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+ZW5lcmd5IG1ldGhvZHM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5mYWxzaWZpYWJpbGl0eTwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pmdlb21ldHJpYyBmbHVpZCBkeW5hbWljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pm1hZ25ldG9oeWRyb2R5bmFtaWNzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+bWVtb3J5IGtlcm5lbHM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5wbGFzbWEgcGh5c2ljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnZpc2NvZWxhc3RpY2l0eTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PndlYWsgc29sdXRpb25zPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+d2Vha+KAk3N0cm9uZyB1bmlxdWVuZXNzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ikhvc3RpbmdJbnN0aXR1dGlvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9Ik9yZ2FuaXphdGlvbmFsIj5DZW50ZXIgZm9yIE9wZW4gU2NpZW5jZTwvY29udHJpYnV0b3JOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9jb3MuaW8vPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJST1IiPmh0dHBzOi8vcm9yLm9yZy8wNWQ1bXphMjk8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ3JlYXRlZCI+MjAyNi0wNy0xNjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDI2LTEyLTAxPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5Qcm9qZWN0PC9yZXNvdXJjZVR5cGU+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8vNm45ZXQ8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8cmlnaHRzTGlzdC8+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5SRVNFQVJDSCBVUERBVEUgfCBERUNFTUJFUiAyMDI2CgpTeW1maWVsZCBOYXZpZXLigJNTdG9rZXMgKFNOUykgaGFzIGFkdmFuY2VkIHRocm91Z2ggdGVuIGFuYWx5dGljYWwgYW5kIGNvbXB1dGF0aW9uYWwgaW52ZXN0aWdhdGlvbnMgZXhhbWluaW5nIHRoZSByZWxhdGlvbnNoaXBzIGJldHdlZW4gaW50ZXJuYWwgY29uZmlndXJhdGlvbiwgaGlzdG9yaWNhbCBkZXBlbmRlbmNlLCBvYnNlcnZhYmxlIGV2b2x1dGlvbiwgYW5kIGluc3RhYmlsaXR5LgoKTUFUSEVNQVRJQ0FMIERFVkVMT1BNRU5UUwoKVGhlIHVwZGF0ZWQgcmVzZWFyY2ggcHJlc2VudHMgZmluZGluZ3MgaW4gYW5jaG9yLWJhc2VkIG9ic2VydmFiaWxpdHksIGluZm9ybWF0aW9uIGFjdGl2YXRpb24sIHJlbGF0aW9uYWwgc3RhdGUgc3VmZmljaWVuY3ksIHN0cnVjdHVyZWQgY29tcHJlc3Npb24sIGV4YWN0IGNhbmNlbGxhdGlvbiBpZGVudGl0aWVzLCBjb25kaXRpb25hbCBlbmVyZ3kgZXN0aW1hdGVzLCBwaGFzZS1kZXBlbmRlbnQgY29tcHJlc3Npb24gYmVoYXZpb3IsIGFuZCBjb21wcmVzc2lvbi1kcml2ZW4gaW5zdGFiaWxpdHkuCgpJTVBMRU1FTlRBVElPTiBBTkQgQVBQTElDQVRJT04KClRoZSBhY2NvbXBhbnlpbmcgZG9jdW1lbnQgY29uc29saWRhdGVzIHRoZSBwcmluY2lwYWwgbWF0aGVtYXRpY2FsIGZpbmRpbmdzLCByZWZpbmVzIHRoZSByZXNlYXJjaCBwb3NpdGlvbiBlc3RhYmxpc2hlZCBpbiB2MC4zLCBpZGVudGlmaWVzIG91dHN0YW5kaW5nIGFuYWx5dGljYWwgcHJvYmxlbXMsIGFuZCBwcm92aWRlcyBhbiBpbXBsZW1lbnRhdGlvbiBndWlkZSBmb3IgY29uc3RydWN0aW5nIGFuZCBpbnZlc3RpZ2F0aW5nIGluZGl2aWR1YWwgU05TIHJlYWxpemF0aW9ucy4gUHJvc3BlY3RpdmUgYXBwbGljYXRpb25zIGluY2x1ZGUgbWF0ZXJpYWxzIHNjaWVuY2UsIGZsdWlkIGR5bmFtaWNzLCBwbGFzbWEgcGh5c2ljcywgYW5kIGFlcm9zcGFjZS4KCkNPTlRJTlVFRCBERVZFTE9QTUVOVAoKU3ltZmllbGQgY29udGludWVzIHRvIGludmVzdGlnYXRlIHBoYXNlLXN0YXRlIGFzIGFuIG9yZ2FuaXppbmcgcHJpbWl0aXZlLCB0aGUgcHJlc2VydmF0aW9uIG9mIGNvbnNlcXVlbnRpYWwgaW5mb3JtYXRpb24gdGhyb3VnaCB0cmFuc2l0aW9uLCBhbmQgdGhlIGRldmVsb3BtZW50IG9mIHBoeXNpY2FsbHkgZ3JvdW5kZWQgbWF0aGVtYXRpY2FsIHJlYWxpemF0aW9ucy4KClJFU0VBUkNIIE1FVEhPRE9MT0dZCgpNYXRoZW1hdGljYWwgZGV2ZWxvcG1lbnQsIGNvbXB1dGF0aW9uYWwgZXhwZXJpbWVudGF0aW9uLCBhbmQgdGVjaG5pY2FsIHJldmlldyB3ZXJlIGNvbmR1Y3RlZCB0aHJvdWdoIGFuIEFJLWFzc2lzdGVkIHJlc2VhcmNoIG1ldGhvZG9sb2d5IGludm9sdmluZyBDaGF0R1BULCBDbGF1ZGUsIGFuZCBHcm9rLiBJbmRlcGVuZGVudCBodW1hbiBtYXRoZW1hdGljYWwgcmV2aWV3IHJlbWFpbnMgb3V0c3RhbmRpbmcuCgpUaGUgbWF0aGVtYXRpY2FsIHNwZWNpZmljYXRpb24sIGV4cGVyaW1lbnRhbCByZWNvcmQsIGFuZCBleGVjdXRhYmxlIGltcGxlbWVudGF0aW9ucyBhcmUgcHJvdmlkZWQgdG8gZmFjaWxpdGF0ZSBleGFtaW5hdGlvbiwgcmVwcm9kdWN0aW9uLCBhbmQgZnVydGhlciBkZXZlbG9wbWVudC4KClN5bWZpZWxkIGludml0ZXMgcmVzZWFyY2hlcnMgdG8gY29uc3RydWN0LCBtb2RpZnksIGFuZCB0ZXN0IHRoZSBtYXRoZW1hdGljcy4KCgoqKioKCldlIGZvcm11bGF0ZSBhIGNsYXNzIG9mIG1lbW9yeS1jb3VwbGVkIGdlbmVyYWxpemF0aW9ucyBvZiB0aGUgaW5jb21wcmVzc2libGUgTmF2aWVy4oCTU3Rva2VzIGVxdWF0aW9ucyBpbiB3aGljaCB0aGUgc3RhdGUgdmFyaWFibGUgaXMgYSBzZWN0aW9uIG9mIGEgdmVjdG9yIGJ1bmRsZSBvdmVyIGEgY2xvc2VkIFJpZW1hbm5pYW4gMy1tYW5pZm9sZCAodGhlIGZpYmVyIGRpbWVuc2lvbiBuZWVkIG5vdCBlcXVhbCB0aGF0IG9mIHRoZSBiYXNlKSwgdHJhbnNwb3J0ZWQgYnkgYW4gYW5jaG9yIGZpZWxkIGFuZCBnb3Zlcm5lZCBieSBtYWludGVuYW5jZSwgY29tcHJlc3Npb24sIG1lbW9yeSwgYW5kIGNvdXBsaW5nIG9wZXJhdG9ycy4gVW5kZXIgc3RydWN0dXJhbCBoeXBvdGhlc2VzIChIMSnigJMoSDcpLCB3ZSBlc3RhYmxpc2ggYSBjb25kaXRpb25hbCBlbmVyZ3kgZXN0aW1hdGUsIHByb3ZlIGxvY2FsIGV4aXN0ZW5jZSBvZiB3ZWFrIHNvbHV0aW9ucyB2aWEgYSBHYWxlcmtpbuKAk1ZvbHRlcnJhIGNvbnN0cnVjdGlvbiwgcmVjb3ZlciB0aGUgcHJlc3N1cmUgaW4gdGhlIHVudHdpc3RlZCBjYXNlLCBlc3RhYmxpc2ggd2Vha+KAk3N0cm9uZyB1bmlxdWVuZXNzIHdoZW4gdGhlIGNvbXByZXNzaW9uIGNvZWZmaWNpZW50IHZhbmlzaGVzLCBhbmQgb2J0YWluIHVuY29uZGl0aW9uYWwgdW5pcXVlbmVzcyBmb3IgdHdvLWRpbWVuc2lvbmFsIHJlYWxpemF0aW9ucy4gVGhlIGNsYXNzaWNhbCBpbmNvbXByZXNzaWJsZSBOYXZpZXLigJNTdG9rZXMgc3lzdGVtIGlzIHJlY292ZXJlZCBleGFjdGx5IGFzIGEgcmVhbGl6YXRpb24uIFdlIGlkZW50aWZ5IGEgbmV3IM67LWRlcGVuZGVudCBvYnN0cnVjdGlvbiB0byB3ZWFr4oCTc3Ryb25nIHVuaXF1ZW5lc3MgZ2VuZXJhdGVkIGJ5IHRoZSBjb21wcmVzc2lvbiBub25saW5lYXJpdHksIGV4dGVuZGluZyB0aGUgY2xhc3NpY2FsIHR3by1kaW1lbnNpb25hbC90aHJlZS1kaW1lbnNpb25hbCBkaWNob3RvbXkuIFdlIHNwZWNpZnkgYSBmYWxzaWZpYWJsZSB2YWxpZGF0aW9uIHByb3RvY29sIGFnYWluc3QgcHVibGljIHBsYXNtYSBkYXRhc2V0cyAoSkVULCBQU1AvU0RPLCBUSEVNSVMvU3VwZXJNQUcpIHdpdGggZXhwbGljaXQgYWNjZXB0YW5jZSBhbmQgcmVqZWN0aW9uIGNyaXRlcmlhLiBObyBlbXBpcmljYWwgdmFsaWRhdGlvbiBpcyBjbGFpbWVkOyB0aGUgZnJhbWV3b3JrIGlzIHNwZWNpZmllZCBwcmVjaXNlbHkgZW5vdWdoIHRvIGJlIGZhbHNpZmllZC48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgogIDxmdW5kaW5nUmVmZXJlbmNlcy8+CiAgPHJlbGF0ZWRJZGVudGlmaWVycy8+CiAgPHJlbGF0ZWRJdGVtcy8+CjwvcmVzb3VyY2U+",
+      "url": "https://osf.io/6n9et/",
+      "contentUrl": null,
+      "metadataVersion": 4,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 27,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2026-07",
+          "total": 21
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 1
+        },
+        {
+          "yearMonth": "2026-09",
+          "total": 5
+        }
+      ],
+      "downloadCount": 5,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2026-07",
+          "total": 4
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 0
+        },
+        {
+          "yearMonth": "2026-09",
+          "total": 1
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2026-07-16T20:19:48.000Z",
+      "registered": "2026-07-16T20:19:49.000Z",
+      "published": "2026",
+      "updated": "2026-12-01T17:48:17.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cos.osf",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cos",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17605/osf.io/6n9et",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

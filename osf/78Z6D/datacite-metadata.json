@@ -1,0 +1,325 @@
+{
+  "data": {
+    "id": "10.17605/osf.io/78z6d",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17605/osf.io/78z6d",
+      "prefix": "10.17605",
+      "suffix": "osf.io/78z6d",
+      "identifiers": [
+        {
+          "identifier": "https://osf.io/78z6d",
+          "identifierType": "URL"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://osf.io/78z6d"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Flynn, Nicole",
+          "nameType": "Personal",
+          "givenName": "Nicole",
+          "familyName": "Flynn",
+          "affiliation": [],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "http://github.com/Symfield",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0009-0002-9748-4680",
+              "nameIdentifierScheme": "ORCID"
+            },
+            {
+              "nameIdentifier": "https://osf.io/ybxch",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "nameIdentifier": "https://www.symfield.ai/",
+              "nameIdentifierScheme": "URL"
+            }
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "lang": "eng",
+          "title": "Structures Couple Through Opposition, Not Alignment: A Geometric Operator Validated Across Biological and Physical Systems"
+        }
+      ],
+      "publisher": "OSF",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "Physical Sciences and Mathematics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Applied Mathematics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "FOS: Mathematics",
+          "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+          "subjectScheme": "Fields of Science and Technology (FOS)"
+        },
+        {
+          "subject": "Other Physical Sciences and Mathematics",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Engineering Science and Materials",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Life Sciences",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Other Engineering Science and Materials",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Other Engineering",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "FOS: Other engineering and technologies",
+          "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+          "subjectScheme": "Fields of Science and Technology (FOS)"
+        },
+        {
+          "subject": "Neuroscience and Neurobiology",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Biochemistry, Biophysics, and Structural Biology",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "Engineering",
+          "subjectScheme": "bepress Digital Commons Three-Tiered Taxonomy"
+        },
+        {
+          "subject": "MICrONS"
+        },
+        {
+          "subject": "Symfield"
+        },
+        {
+          "subject": "complementary opposition"
+        },
+        {
+          "subject": "connectome analysis"
+        },
+        {
+          "subject": "cross-domain validation"
+        },
+        {
+          "subject": "crystal bonding"
+        },
+        {
+          "subject": "field-coherent mathematics"
+        },
+        {
+          "subject": "geometric opposition"
+        },
+        {
+          "subject": "network topology"
+        },
+        {
+          "subject": "non-collapse mathematics"
+        },
+        {
+          "subject": "opposition enrichment"
+        },
+        {
+          "subject": "protein structure prediction"
+        },
+        {
+          "subject": "spatial geometry"
+        },
+        {
+          "subject": "structural coupling"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Center for Open Science",
+          "nameType": "Organizational",
+          "affiliation": [],
+          "contributorType": "HostingInstitution",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://cos.io/",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://ror.org",
+              "nameIdentifier": "https://ror.org/05d5mza29",
+              "nameIdentifierScheme": "ROR"
+            }
+          ]
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-04-01",
+          "dateType": "Created"
+        },
+        {
+          "date": "2026-04-01",
+          "dateType": "Updated"
+        },
+        {
+          "date": "2026",
+          "dateType": "Issued"
+        }
+      ],
+      "language": "en",
+      "types": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "Project",
+        "resourceTypeGeneral": "Preprint"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution No Derivatives 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-nd-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "lang": "eng",
+          "description": "A Mathematical Framework for TSΔ Pairing Dynamics\nAbstract\nWe formalize the geometric opposition operator (⊗) that governs pairing dynamics between Tertiary Substrate Delta (TSΔ) structures. Initial empirical validation on neural connectome data (MICrONS Phase 1, 81 neurons, 842 connections) demonstrates that structures couple through complementary geometric configurations (ρ = 0.63 for hub prediction, p &lt; 10⁻¹⁰), not through alignment. Cross-domain validation across seven systems spanning neural, protein, and crystalline substrates confirms the principle with no parameter tuning between domains.\nThe opposition principle emerged from empirical testing against neural data, consistent with prior theoretical observations of TSΔ pairing dynamics that had not yet been formally characterized.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vNzhaNkQ8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sZSBGbHlubjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwOi8vZ2l0aHViLmNvbS9TeW1maWVsZDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiPjAwMDktMDAwMi05NzQ4LTQ2ODA8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8veWJ4Y2g8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly93d3cuc3ltZmllbGQuYWkvPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGUgeG1sOmxhbmc9ImVuZyI+U3RydWN0dXJlcyBDb3VwbGUgVGhyb3VnaCBPcHBvc2l0aW9uLCBOb3QgQWxpZ25tZW50OiBBIEdlb21ldHJpYyBPcGVyYXRvciBWYWxpZGF0ZWQgQWNyb3NzIEJpb2xvZ2ljYWwgYW5kIFBoeXNpY2FsIFN5c3RlbXM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+T1NGPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI2PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5QaHlzaWNhbCBTY2llbmNlcyBhbmQgTWF0aGVtYXRpY3M8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPkFwcGxpZWQgTWF0aGVtYXRpY3M8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPk90aGVyIFBoeXNpY2FsIFNjaWVuY2VzIGFuZCBNYXRoZW1hdGljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+RW5naW5lZXJpbmcgU2NpZW5jZSBhbmQgTWF0ZXJpYWxzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5MaWZlIFNjaWVuY2VzPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5PdGhlciBFbmdpbmVlcmluZyBTY2llbmNlIGFuZCBNYXRlcmlhbHM8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJiZXByZXNzIERpZ2l0YWwgQ29tbW9ucyBUaHJlZS1UaWVyZWQgVGF4b25vbXkiPk90aGVyIEVuZ2luZWVyaW5nPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5OZXVyb3NjaWVuY2UgYW5kIE5ldXJvYmlvbG9neTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9ImJlcHJlc3MgRGlnaXRhbCBDb21tb25zIFRocmVlLVRpZXJlZCBUYXhvbm9teSI+QmlvY2hlbWlzdHJ5LCBCaW9waHlzaWNzLCBhbmQgU3RydWN0dXJhbCBCaW9sb2d5PC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iYmVwcmVzcyBEaWdpdGFsIENvbW1vbnMgVGhyZWUtVGllcmVkIFRheG9ub215Ij5FbmdpbmVlcmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pk1JQ3JPTlM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5TeW1maWVsZDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PmNvbXBsZW1lbnRhcnkgb3Bwb3NpdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PmNvbm5lY3RvbWUgYW5hbHlzaXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5jcm9zcy1kb21haW4gdmFsaWRhdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PmNyeXN0YWwgYm9uZGluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0PmZpZWxkLWNvaGVyZW50IG1hdGhlbWF0aWNzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+Z2VvbWV0cmljIG9wcG9zaXRpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdD5uZXR3b3JrIHRvcG9sb2d5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+bm9uLWNvbGxhcHNlIG1hdGhlbWF0aWNzPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+b3Bwb3NpdGlvbiBlbnJpY2htZW50PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+cHJvdGVpbiBzdHJ1Y3R1cmUgcHJlZGljdGlvbjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnNwYXRpYWwgZ2VvbWV0cnk8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5zdHJ1Y3R1cmFsIGNvdXBsaW5nPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9Ikhvc3RpbmdJbnN0aXR1dGlvbiI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9Ik9yZ2FuaXphdGlvbmFsIj5DZW50ZXIgZm9yIE9wZW4gU2NpZW5jZTwvY29udHJpYnV0b3JOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9jb3MuaW8vPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJST1IiPmh0dHBzOi8vcm9yLm9yZy8wNWQ1bXphMjk8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ3JlYXRlZCI+MjAyNi0wNC0wMTwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDI2LTA0LTAxPC9kYXRlPgogIDwvZGF0ZXM+CiAgPGxhbmd1YWdlPmVuZzwvbGFuZ3VhZ2U+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJQcmVwcmludCI+UHJvamVjdDwvcmVzb3VyY2VUeXBlPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJVUkwiPmh0dHBzOi8vb3NmLmlvLzc4ejZkPC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5kLzQuMC9sZWdhbGNvZGUiPkNDLUJZIEF0dHJpYnV0aW9uLU5vIERlcml2YXRpdmVzIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCIgeG1sOmxhbmc9ImVuZyI+QSBNYXRoZW1hdGljYWwgRnJhbWV3b3JrIGZvciBUU86UIFBhaXJpbmcgRHluYW1pY3MKQWJzdHJhY3QKV2UgZm9ybWFsaXplIHRoZSBnZW9tZXRyaWMgb3Bwb3NpdGlvbiBvcGVyYXRvciAo4oqXKSB0aGF0IGdvdmVybnMgcGFpcmluZyBkeW5hbWljcyBiZXR3ZWVuIFRlcnRpYXJ5IFN1YnN0cmF0ZSBEZWx0YSAoVFPOlCkgc3RydWN0dXJlcy4gSW5pdGlhbCBlbXBpcmljYWwgdmFsaWRhdGlvbiBvbiBuZXVyYWwgY29ubmVjdG9tZSBkYXRhIChNSUNyT05TIFBoYXNlIDEsIDgxIG5ldXJvbnMsIDg0MiBjb25uZWN0aW9ucykgZGVtb25zdHJhdGVzIHRoYXQgc3RydWN0dXJlcyBjb3VwbGUgdGhyb3VnaCBjb21wbGVtZW50YXJ5IGdlb21ldHJpYyBjb25maWd1cmF0aW9ucyAoz4EgPSAwLjYzIGZvciBodWIgcHJlZGljdGlvbiwgcCAmYW1wO2x0OyAxMOKBu8K54oGwKSwgbm90IHRocm91Z2ggYWxpZ25tZW50LiBDcm9zcy1kb21haW4gdmFsaWRhdGlvbiBhY3Jvc3Mgc2V2ZW4gc3lzdGVtcyBzcGFubmluZyBuZXVyYWwsIHByb3RlaW4sIGFuZCBjcnlzdGFsbGluZSBzdWJzdHJhdGVzIGNvbmZpcm1zIHRoZSBwcmluY2lwbGUgd2l0aCBubyBwYXJhbWV0ZXIgdHVuaW5nIGJldHdlZW4gZG9tYWlucy4KVGhlIG9wcG9zaXRpb24gcHJpbmNpcGxlIGVtZXJnZWQgZnJvbSBlbXBpcmljYWwgdGVzdGluZyBhZ2FpbnN0IG5ldXJhbCBkYXRhLCBjb25zaXN0ZW50IHdpdGggcHJpb3IgdGhlb3JldGljYWwgb2JzZXJ2YXRpb25zIG9mIFRTzpQgcGFpcmluZyBkeW5hbWljcyB0aGF0IGhhZCBub3QgeWV0IGJlZW4gZm9ybWFsbHkgY2hhcmFjdGVyaXplZC48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgogIDxmdW5kaW5nUmVmZXJlbmNlcy8+CiAgPHJlbGF0ZWRJZGVudGlmaWVycy8+CiAgPHJlbGF0ZWRJdGVtcy8+CjwvcmVzb3VyY2U+",
+      "url": "https://osf.io/78z6d/",
+      "contentUrl": null,
+      "metadataVersion": 2,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 44,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2026-06",
+          "total": 19
+        },
+        {
+          "yearMonth": "2026-07",
+          "total": 22
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 2
+        },
+        {
+          "yearMonth": "2026-09",
+          "total": 1
+        }
+      ],
+      "downloadCount": 6,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2026-06",
+          "total": 2
+        },
+        {
+          "yearMonth": "2026-07",
+          "total": 4
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 0
+        },
+        {
+          "yearMonth": "2026-09",
+          "total": 0
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 1,
+      "citationsOverTime": [
+        {
+          "year": "2026",
+          "total": 1
+        }
+      ],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2026-04-01T01:36:35.000Z",
+      "registered": "2026-04-01T01:36:36.000Z",
+      "published": "2026",
+      "updated": "2026-04-01T12:16:17.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cos.osf",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cos",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17605/osf.io/78z6d",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": [
+          {
+            "id": "10.17605/osf.io/rzdct",
+            "type": "dois"
+          }
+        ]
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

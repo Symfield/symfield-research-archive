@@ -1,0 +1,173 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T03:04:12Z",
+      "timestamp": 1796699052950,
+      "version": "4.11.3"
+    },
+    "reference-count": 10,
+    "publisher": "Symfield Research",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "abstract": "<jats:p>A mathematical description can be exact while leaving its source unresolved. This is more than a general warning that models are incomplete. Different underlying states can yield identical observations, and further calculation need not recover the distinctions that observation has removed. This essay examines that boundary through a simple observation map, the data-processing inequality, quantum reduced states, and Markov traces. A small stochastic model then shows how an intervention can separate mechanisms that selected observational statistics leave indistinguishable. The question is what changes when an account becomes more elaborate, its internal consequences, its access to the system, or both. Mathematics makes these differences precise. Its value includes showing where a description succeeds, where identification remains open, and what another apparatus would have to make available.</jats:p>",
+    "DOI": "10.66516/mald0926",
+    "type": "report",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T02:47:38Z",
+      "timestamp": 1796698058000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Mathematics, Apparatus, and the Limits of Description"
+    ],
+    "prefix": "10.66516",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-9748-4680",
+        "authenticated-orcid": false,
+        "given": "Nicole",
+        "family": "Flynn",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Symfield Research"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56161",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          19
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Beaudry, Normand J., and Renato Renner. 2012. “An intuitive proof of the data processing inequality.” Quantum Information and Computation 12(5–6): 432–441.",
+        "DOI": "10.26421/QIC12.5-6-4"
+      },
+      {
+        "key": "ref2",
+        "unstructured": "Preskill, John. Lecture Notes for Physics 219: Quantum Computation. Chapter 2, “Foundations I: States and Ensembles.” California Institute of Technology."
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Li, Jing, and Panos Stinis. 2019. “Mori–Zwanzig reduced models for uncertainty quantification.” Journal of Computational Dynamics 6(1): 39–68. doi:10.3934/jcd.2019002.",
+        "DOI": "10.3934/jcd.2019002"
+      },
+      {
+        "key": "ref4",
+        "unstructured": "Flynn, Nicole. 2026. “What Lies Beneath Spacetime? Donald Hoffman, Recursive Trace Logic, and the Mathematics of the Observer.” Symfield PBC, September."
+      },
+      {
+        "key": "ref5",
+        "unstructured": "Flynn, Nicole. 2026. “Debris as Predictive Compression: An Exact Return Bias and an Open Equation Spine for Observer-Relative Coupling.” Technical Research Note v0.3, with companion computational notes I and II. Symfield PBC, September 17 to 18."
+      },
+      {
+        "key": "ref6",
+        "unstructured": "Flynn, Nicole. 2026. “Debris on K_n: Exact First-Return Law and the Identifiability of the Unrealized-Transition Channel.” Companion computational note II, in Debris as Predictive Compression, v0.3. Symfield PBC, September 18."
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hoffman, Donald D., and Chetan Prakash. 2014. “Objects of Consciousness.” Frontiers in Psychology 5: 577. doi:10.3389/fpsyg.2014.00577.",
+        "DOI": "10.3389/fpsyg.2014.00577"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meyer, Carl D. 1989. “Stochastic Complementation, Uncoupling Markov Chains, and the Theory of Nearly Reducible Systems.” SIAM Review 31(2): 240–272.",
+        "DOI": "10.1137/1031050"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zwanzig, Robert. 1961. “Memory Effects in Irreversible Thermodynamics.” Physical Review 124(4): 983–992. doi:10.1103/PhysRev.124.983.",
+        "DOI": "10.1103/PhysRev.124.983"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Mori, Hazime. 1965. “Transport, Collective Motion, and Brownian Motion.” Progress of Theoretical Physics 33(3): 423–455. doi:10.1143/PTP.33.423.",
+        "DOI": "10.1143/PTP.33.423"
+      }
+    ],
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T02:47:44Z",
+      "timestamp": 1796698064000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://symfield.ai/mathematics-apparatus-and-the-limits-of-description/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          19
+        ]
+      ]
+    },
+    "references-count": 10,
+    "URL": "https://doi.org/10.66516/mald0926",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          19
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "id": "10.17605/osf.io/rzdct",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17605/osf.io/rzdct",
+      "prefix": "10.17605",
+      "suffix": "osf.io/rzdct",
+      "identifiers": [
+        {
+          "identifier": "https://osf.io/rzdct",
+          "identifierType": "URL"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://osf.io/rzdct"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Nicole Flynn",
+          "nameType": "Personal",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "http://github.com/Symfield",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0009-0002-9748-4680",
+              "nameIdentifierScheme": "ORCID"
+            },
+            {
+              "nameIdentifier": "https://osf.io/ybxch",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "nameIdentifier": "https://www.symfield.ai/",
+              "nameIdentifierScheme": "URL"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "Geometric Opposition as Discrete Curvature, Spectral Selection, and Defect Resolution: Hidden Structure in the ⊗ Operator V2F"
+        }
+      ],
+      "publisher": "OSF",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [],
+      "contributors": [
+        {
+          "name": "Center for Open Science",
+          "nameType": "Organizational",
+          "contributorType": "HostingInstitution",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://cos.io/",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://ror.org",
+              "nameIdentifier": "https://ror.org/05d5mza29",
+              "nameIdentifierScheme": "ROR"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-07-02",
+          "dateType": "Created"
+        },
+        {
+          "date": "2026-07-02",
+          "dateType": "Updated"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "Project",
+        "resourceTypeGeneral": "Text"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "References",
+          "relatedIdentifier": "10.17605/osf.io/78z6d",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "relatedItems": [
+        {
+          "titles": [
+            {
+              "lang": "eng",
+              "title": "Structures Couple Through Opposition, Not Alignment: A Geometric Operator Validated Across Biological and Physical Systems"
+            }
+          ],
+          "creators": [],
+          "publisher": "OSF",
+          "contributors": [],
+          "relationType": "References",
+          "publicationYear": "2026",
+          "relatedItemType": "Preprint",
+          "relatedItemIdentifier": {
+            "relatedItemIdentifier": "10.17605/osf.io/78z6d",
+            "relatedItemIdentifierType": "DOI"
+          }
+        }
+      ],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution No Derivatives 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-nd-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "Mathematical mechanism paper developing the geometric opposition operator ⊗ introduced empirically in Flynn (2026, OSF.IO/78Z6D). Establishes that the operator, computed from local coordinates alone, connects to five distinct mathematical structures: discrete Gaussian curvature, spectral network backbone, topological defects, causal directionality, and thermodynamic optimization via a geometric Hamiltonian. Positions the framework against Ollivier-Ricci curvature, hyperbolic network embedding, signed Laplacians, persistent homology, and information geometry. Includes three falsifiable predictions.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vUlpEQ1Q8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sZSBGbHlubjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwOi8vZ2l0aHViLmNvbS9TeW1maWVsZDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiPjAwMDktMDAwMi05NzQ4LTQ2ODA8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8veWJ4Y2g8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly93d3cuc3ltZmllbGQuYWkvPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+R2VvbWV0cmljIE9wcG9zaXRpb24gYXMgRGlzY3JldGUgQ3VydmF0dXJlLCBTcGVjdHJhbCBTZWxlY3Rpb24sIGFuZCBEZWZlY3QgUmVzb2x1dGlvbjogSGlkZGVuIFN0cnVjdHVyZSBpbiB0aGUg4oqXIE9wZXJhdG9yIFYyRjwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5PU0Y8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHMvPgogIDxjb250cmlidXRvcnM+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJIb3N0aW5nSW5zdGl0dXRpb24iPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJPcmdhbml6YXRpb25hbCI+Q2VudGVyIGZvciBPcGVuIFNjaWVuY2U8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJVUkwiPmh0dHBzOi8vY29zLmlvLzwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iUk9SIj5odHRwczovL3Jvci5vcmcvMDVkNW16YTI5PC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgPC9jb250cmlidXRvcnM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IkNyZWF0ZWQiPjIwMjYtMDctMDI8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCI+MjAyNi0wNy0wMjwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iVGV4dCI+UHJvamVjdDwvcmVzb3VyY2VUeXBlPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJVUkwiPmh0dHBzOi8vb3NmLmlvL3J6ZGN0PC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5kLzQuMC9sZWdhbGNvZGUiPkNDLUJZIEF0dHJpYnV0aW9uLU5vIERlcml2YXRpdmVzIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+TWF0aGVtYXRpY2FsIG1lY2hhbmlzbSBwYXBlciBkZXZlbG9waW5nIHRoZSBnZW9tZXRyaWMgb3Bwb3NpdGlvbiBvcGVyYXRvciDiipcgaW50cm9kdWNlZCBlbXBpcmljYWxseSBpbiBGbHlubiAoMjAyNiwgT1NGLklPLzc4WjZEKS4gRXN0YWJsaXNoZXMgdGhhdCB0aGUgb3BlcmF0b3IsIGNvbXB1dGVkIGZyb20gbG9jYWwgY29vcmRpbmF0ZXMgYWxvbmUsIGNvbm5lY3RzIHRvIGZpdmUgZGlzdGluY3QgbWF0aGVtYXRpY2FsIHN0cnVjdHVyZXM6IGRpc2NyZXRlIEdhdXNzaWFuIGN1cnZhdHVyZSwgc3BlY3RyYWwgbmV0d29yayBiYWNrYm9uZSwgdG9wb2xvZ2ljYWwgZGVmZWN0cywgY2F1c2FsIGRpcmVjdGlvbmFsaXR5LCBhbmQgdGhlcm1vZHluYW1pYyBvcHRpbWl6YXRpb24gdmlhIGEgZ2VvbWV0cmljIEhhbWlsdG9uaWFuLiBQb3NpdGlvbnMgdGhlIGZyYW1ld29yayBhZ2FpbnN0IE9sbGl2aWVyLVJpY2NpIGN1cnZhdHVyZSwgaHlwZXJib2xpYyBuZXR3b3JrIGVtYmVkZGluZywgc2lnbmVkIExhcGxhY2lhbnMsIHBlcnNpc3RlbnQgaG9tb2xvZ3ksIGFuZCBpbmZvcm1hdGlvbiBnZW9tZXRyeS4gSW5jbHVkZXMgdGhyZWUgZmFsc2lmaWFibGUgcHJlZGljdGlvbnMuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXMvPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iUmVmZXJlbmNlcyI+MTAuMTc2MDUvT1NGLklPLzc4WjZEPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8cmVsYXRlZEl0ZW1zPgogICAgPHJlbGF0ZWRJdGVtIHJlbGF0aW9uVHlwZT0iUmVmZXJlbmNlcyIgcmVsYXRlZEl0ZW1UeXBlPSJQcmVwcmludCI+CiAgICAgIDxyZWxhdGVkSXRlbUlkZW50aWZpZXIgcmVsYXRlZEl0ZW1JZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vNzhaNkQ8L3JlbGF0ZWRJdGVtSWRlbnRpZmllcj4KICAgICAgPHRpdGxlcz4KICAgICAgICA8dGl0bGUgeG1sOmxhbmc9ImVuZyI+U3RydWN0dXJlcyBDb3VwbGUgVGhyb3VnaCBPcHBvc2l0aW9uLCBOb3QgQWxpZ25tZW50OiBBIEdlb21ldHJpYyBPcGVyYXRvciBWYWxpZGF0ZWQgQWNyb3NzIEJpb2xvZ2ljYWwgYW5kIFBoeXNpY2FsIFN5c3RlbXM8L3RpdGxlPgogICAgICA8L3RpdGxlcz4KICAgICAgPHB1YmxpY2F0aW9uWWVhcj4yMDI2PC9wdWJsaWNhdGlvblllYXI+CiAgICAgIDxwdWJsaXNoZXI+T1NGPC9wdWJsaXNoZXI+CiAgICA8L3JlbGF0ZWRJdGVtPgogIDwvcmVsYXRlZEl0ZW1zPgo8L3Jlc291cmNlPg==",
+      "url": "https://osf.io/rzdct/",
+      "contentUrl": null,
+      "metadataVersion": 0,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 112,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2026-07",
+          "total": 110
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 2
+        }
+      ],
+      "downloadCount": 13,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2026-07",
+          "total": 13
+        },
+        {
+          "yearMonth": "2026-08",
+          "total": 0
+        }
+      ],
+      "referenceCount": 1,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2026-07-02T01:52:51.000Z",
+      "registered": "2026-07-02T01:52:52.000Z",
+      "published": "2026",
+      "updated": "2026-07-02T01:52:52.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cos.osf",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cos",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17605/osf.io/rzdct",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": [
+          {
+            "id": "10.17605/osf.io/78z6d",
+            "type": "dois"
+          }
+        ]
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}

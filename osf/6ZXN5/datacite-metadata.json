@@ -1,0 +1,190 @@
+{
+  "data": {
+    "id": "10.17605/osf.io/6zxn5",
+    "type": "dois",
+    "attributes": {
+      "doi": "10.17605/osf.io/6zxn5",
+      "prefix": "10.17605",
+      "suffix": "osf.io/6zxn5",
+      "identifiers": [
+        {
+          "identifier": "https://osf.io/6zxn5",
+          "identifierType": "URL"
+        }
+      ],
+      "alternateIdentifiers": [
+        {
+          "alternateIdentifierType": "URL",
+          "alternateIdentifier": "https://osf.io/6zxn5"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Nicole Flynn",
+          "nameType": "Personal",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "http://github.com/Symfield",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0009-0002-9748-4680",
+              "nameIdentifierScheme": "ORCID"
+            },
+            {
+              "nameIdentifier": "https://osf.io/ybxch",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "nameIdentifier": "https://www.symfield.ai/",
+              "nameIdentifierScheme": "URL"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "Before Politics: The Observer Architecture Every Civilization Is Forced to Build"
+        }
+      ],
+      "publisher": "OSF",
+      "container": {},
+      "publicationYear": 2026,
+      "subjects": [],
+      "contributors": [
+        {
+          "name": "Center for Open Science",
+          "nameType": "Organizational",
+          "contributorType": "HostingInstitution",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://cos.io/",
+              "nameIdentifierScheme": "URL"
+            },
+            {
+              "schemeUri": "https://ror.org",
+              "nameIdentifier": "https://ror.org/05d5mza29",
+              "nameIdentifierScheme": "ROR"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-07-15",
+          "dateType": "Created"
+        },
+        {
+          "date": "2026-07-15",
+          "dateType": "Updated"
+        }
+      ],
+      "language": null,
+      "types": {
+        "ris": "RPRT",
+        "bibtex": "article",
+        "citeproc": "article-journal",
+        "schemaOrg": "ScholarlyArticle",
+        "resourceType": "Project",
+        "resourceTypeGeneral": "Text"
+      },
+      "relatedIdentifiers": [],
+      "relatedItems": [],
+      "sizes": [],
+      "formats": [],
+      "version": null,
+      "rightsList": [
+        {
+          "rights": "Creative Commons Attribution No Derivatives 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-nd-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "descriptions": [
+        {
+          "description": "This essay argues that the debates surrounding Palantir reveal a much older problem than artificial intelligence, surveillance, or software. They expose a recurring structural question that every sufficiently complex civilization has been forced to answer: who is authorized to see on behalf of the many, and by what principle does that perception become legitimate?\n\nThe paper advances the Lyncean Imperative, the proposition that every sufficiently complex society is structurally compelled to construct privileged observer architectures capable of coordinating collective action beyond the perceptual capacity of any individual. Rather than treating this pattern as a historical inheritance, the paper argues that it is a recurring structural solution to the One-and-the-Many problem that emerges wherever societies reach sufficient scale.\n\nDrawing on examples spanning Greek mythology, classical philosophy, religious and bureaucratic institutions, modern scientific practice, and contemporary computational systems, the paper argues that each observer architecture operates by executing a constitutive distinction, or \"cut,\" that determines what becomes visible and what disappears from consideration. Although the technologies and principles of legitimacy change across civilizations, the underlying structural function remains remarkably stable.\n\nPalantir serves as the contemporary case study through which this architecture becomes especially visible. The paper argues that the company's ontology framework represents the industrialization of an observer architecture that has appeared throughout history in different forms. The central question is therefore not whether Palantir is unique, but whether it represents the latest manifestation of an enduring civilizational pattern.\n\nThe paper further proposes that all privileged observer architectures exhibit a common limitation, termed the Lyncean failure. They become increasingly effective at locating objects while remaining structurally unable to preserve the relational field from which those objects emerge. The argument suggests that this limitation is not unique to computational systems, but is shared by every architecture that derives authority from privileged observation.\n\nThe central thesis is presented as a falsifiable structural claim. Three explicit classes of counterexample are identified that would refute or substantially weaken the argument, inviting empirical and theoretical examination rather than presenting the framework as a closed philosophical system.\n\nKeywords: Palantir, ontology, observer architecture, perception, systems theory, legitimacy, epistemology, computational governance, philosophy of technology, Lynceus, structural recurrence.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "geoLocations": [],
+      "fundingReferences": [],
+      "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNzYwNS9PU0YuSU8vNlpYTjU8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sZSBGbHlubjwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwOi8vZ2l0aHViLmNvbS9TeW1maWVsZDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiPjAwMDktMDAwMi05NzQ4LTQ2ODA8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly9vc2YuaW8veWJ4Y2g8L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlVSTCI+aHR0cHM6Ly93d3cuc3ltZmllbGQuYWkvPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+QmVmb3JlIFBvbGl0aWNzOiBUaGUgT2JzZXJ2ZXIgQXJjaGl0ZWN0dXJlIEV2ZXJ5IENpdmlsaXphdGlvbiBJcyBGb3JjZWQgdG8gQnVpbGQ8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+T1NGPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI2PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzLz4KICA8Y29udHJpYnV0b3JzPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iSG9zdGluZ0luc3RpdHV0aW9uIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iT3JnYW5pemF0aW9uYWwiPkNlbnRlciBmb3IgT3BlbiBTY2llbmNlPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iVVJMIj5odHRwczovL2Nvcy5pby88L25hbWVJZGVudGlmaWVyPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9IlJPUiI+aHR0cHM6Ly9yb3Iub3JnLzA1ZDVtemEyOTwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDI2LTA3LTE1PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjYtMDctMTU8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPlByb2plY3Q8L3Jlc291cmNlVHlwZT4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iVVJMIj5odHRwczovL29zZi5pby82enhuNTwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS1uZC80LjAvbGVnYWxjb2RlIj5DQy1CWSBBdHRyaWJ1dGlvbi1ObyBEZXJpdmF0aXZlcyA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoaXMgZXNzYXkgYXJndWVzIHRoYXQgdGhlIGRlYmF0ZXMgc3Vycm91bmRpbmcgUGFsYW50aXIgcmV2ZWFsIGEgbXVjaCBvbGRlciBwcm9ibGVtIHRoYW4gYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UsIHN1cnZlaWxsYW5jZSwgb3Igc29mdHdhcmUuIFRoZXkgZXhwb3NlIGEgcmVjdXJyaW5nIHN0cnVjdHVyYWwgcXVlc3Rpb24gdGhhdCBldmVyeSBzdWZmaWNpZW50bHkgY29tcGxleCBjaXZpbGl6YXRpb24gaGFzIGJlZW4gZm9yY2VkIHRvIGFuc3dlcjogd2hvIGlzIGF1dGhvcml6ZWQgdG8gc2VlIG9uIGJlaGFsZiBvZiB0aGUgbWFueSwgYW5kIGJ5IHdoYXQgcHJpbmNpcGxlIGRvZXMgdGhhdCBwZXJjZXB0aW9uIGJlY29tZSBsZWdpdGltYXRlPwoKVGhlIHBhcGVyIGFkdmFuY2VzIHRoZSBMeW5jZWFuIEltcGVyYXRpdmUsIHRoZSBwcm9wb3NpdGlvbiB0aGF0IGV2ZXJ5IHN1ZmZpY2llbnRseSBjb21wbGV4IHNvY2lldHkgaXMgc3RydWN0dXJhbGx5IGNvbXBlbGxlZCB0byBjb25zdHJ1Y3QgcHJpdmlsZWdlZCBvYnNlcnZlciBhcmNoaXRlY3R1cmVzIGNhcGFibGUgb2YgY29vcmRpbmF0aW5nIGNvbGxlY3RpdmUgYWN0aW9uIGJleW9uZCB0aGUgcGVyY2VwdHVhbCBjYXBhY2l0eSBvZiBhbnkgaW5kaXZpZHVhbC4gUmF0aGVyIHRoYW4gdHJlYXRpbmcgdGhpcyBwYXR0ZXJuIGFzIGEgaGlzdG9yaWNhbCBpbmhlcml0YW5jZSwgdGhlIHBhcGVyIGFyZ3VlcyB0aGF0IGl0IGlzIGEgcmVjdXJyaW5nIHN0cnVjdHVyYWwgc29sdXRpb24gdG8gdGhlIE9uZS1hbmQtdGhlLU1hbnkgcHJvYmxlbSB0aGF0IGVtZXJnZXMgd2hlcmV2ZXIgc29jaWV0aWVzIHJlYWNoIHN1ZmZpY2llbnQgc2NhbGUuCgpEcmF3aW5nIG9uIGV4YW1wbGVzIHNwYW5uaW5nIEdyZWVrIG15dGhvbG9neSwgY2xhc3NpY2FsIHBoaWxvc29waHksIHJlbGlnaW91cyBhbmQgYnVyZWF1Y3JhdGljIGluc3RpdHV0aW9ucywgbW9kZXJuIHNjaWVudGlmaWMgcHJhY3RpY2UsIGFuZCBjb250ZW1wb3JhcnkgY29tcHV0YXRpb25hbCBzeXN0ZW1zLCB0aGUgcGFwZXIgYXJndWVzIHRoYXQgZWFjaCBvYnNlcnZlciBhcmNoaXRlY3R1cmUgb3BlcmF0ZXMgYnkgZXhlY3V0aW5nIGEgY29uc3RpdHV0aXZlIGRpc3RpbmN0aW9uLCBvciAiY3V0LCIgdGhhdCBkZXRlcm1pbmVzIHdoYXQgYmVjb21lcyB2aXNpYmxlIGFuZCB3aGF0IGRpc2FwcGVhcnMgZnJvbSBjb25zaWRlcmF0aW9uLiBBbHRob3VnaCB0aGUgdGVjaG5vbG9naWVzIGFuZCBwcmluY2lwbGVzIG9mIGxlZ2l0aW1hY3kgY2hhbmdlIGFjcm9zcyBjaXZpbGl6YXRpb25zLCB0aGUgdW5kZXJseWluZyBzdHJ1Y3R1cmFsIGZ1bmN0aW9uIHJlbWFpbnMgcmVtYXJrYWJseSBzdGFibGUuCgpQYWxhbnRpciBzZXJ2ZXMgYXMgdGhlIGNvbnRlbXBvcmFyeSBjYXNlIHN0dWR5IHRocm91Z2ggd2hpY2ggdGhpcyBhcmNoaXRlY3R1cmUgYmVjb21lcyBlc3BlY2lhbGx5IHZpc2libGUuIFRoZSBwYXBlciBhcmd1ZXMgdGhhdCB0aGUgY29tcGFueSdzIG9udG9sb2d5IGZyYW1ld29yayByZXByZXNlbnRzIHRoZSBpbmR1c3RyaWFsaXphdGlvbiBvZiBhbiBvYnNlcnZlciBhcmNoaXRlY3R1cmUgdGhhdCBoYXMgYXBwZWFyZWQgdGhyb3VnaG91dCBoaXN0b3J5IGluIGRpZmZlcmVudCBmb3Jtcy4gVGhlIGNlbnRyYWwgcXVlc3Rpb24gaXMgdGhlcmVmb3JlIG5vdCB3aGV0aGVyIFBhbGFudGlyIGlzIHVuaXF1ZSwgYnV0IHdoZXRoZXIgaXQgcmVwcmVzZW50cyB0aGUgbGF0ZXN0IG1hbmlmZXN0YXRpb24gb2YgYW4gZW5kdXJpbmcgY2l2aWxpemF0aW9uYWwgcGF0dGVybi4KClRoZSBwYXBlciBmdXJ0aGVyIHByb3Bvc2VzIHRoYXQgYWxsIHByaXZpbGVnZWQgb2JzZXJ2ZXIgYXJjaGl0ZWN0dXJlcyBleGhpYml0IGEgY29tbW9uIGxpbWl0YXRpb24sIHRlcm1lZCB0aGUgTHluY2VhbiBmYWlsdXJlLiBUaGV5IGJlY29tZSBpbmNyZWFzaW5nbHkgZWZmZWN0aXZlIGF0IGxvY2F0aW5nIG9iamVjdHMgd2hpbGUgcmVtYWluaW5nIHN0cnVjdHVyYWxseSB1bmFibGUgdG8gcHJlc2VydmUgdGhlIHJlbGF0aW9uYWwgZmllbGQgZnJvbSB3aGljaCB0aG9zZSBvYmplY3RzIGVtZXJnZS4gVGhlIGFyZ3VtZW50IHN1Z2dlc3RzIHRoYXQgdGhpcyBsaW1pdGF0aW9uIGlzIG5vdCB1bmlxdWUgdG8gY29tcHV0YXRpb25hbCBzeXN0ZW1zLCBidXQgaXMgc2hhcmVkIGJ5IGV2ZXJ5IGFyY2hpdGVjdHVyZSB0aGF0IGRlcml2ZXMgYXV0aG9yaXR5IGZyb20gcHJpdmlsZWdlZCBvYnNlcnZhdGlvbi4KClRoZSBjZW50cmFsIHRoZXNpcyBpcyBwcmVzZW50ZWQgYXMgYSBmYWxzaWZpYWJsZSBzdHJ1Y3R1cmFsIGNsYWltLiBUaHJlZSBleHBsaWNpdCBjbGFzc2VzIG9mIGNvdW50ZXJleGFtcGxlIGFyZSBpZGVudGlmaWVkIHRoYXQgd291bGQgcmVmdXRlIG9yIHN1YnN0YW50aWFsbHkgd2Vha2VuIHRoZSBhcmd1bWVudCwgaW52aXRpbmcgZW1waXJpY2FsIGFuZCB0aGVvcmV0aWNhbCBleGFtaW5hdGlvbiByYXRoZXIgdGhhbiBwcmVzZW50aW5nIHRoZSBmcmFtZXdvcmsgYXMgYSBjbG9zZWQgcGhpbG9zb3BoaWNhbCBzeXN0ZW0uCgpLZXl3b3JkczogUGFsYW50aXIsIG9udG9sb2d5LCBvYnNlcnZlciBhcmNoaXRlY3R1cmUsIHBlcmNlcHRpb24sIHN5c3RlbXMgdGhlb3J5LCBsZWdpdGltYWN5LCBlcGlzdGVtb2xvZ3ksIGNvbXB1dGF0aW9uYWwgZ292ZXJuYW5jZSwgcGhpbG9zb3BoeSBvZiB0ZWNobm9sb2d5LCBMeW5jZXVzLCBzdHJ1Y3R1cmFsIHJlY3VycmVuY2UuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXMvPgogIDxyZWxhdGVkSWRlbnRpZmllcnMvPgogIDxyZWxhdGVkSXRlbXMvPgo8L3Jlc291cmNlPg==",
+      "url": "https://osf.io/6zxn5/",
+      "contentUrl": null,
+      "metadataVersion": 0,
+      "schemaVersion": "http://datacite.org/schema/kernel-4",
+      "source": "mds",
+      "isActive": true,
+      "state": "findable",
+      "reason": null,
+      "viewCount": 1,
+      "viewsOverTime": [
+        {
+          "yearMonth": "2026-07",
+          "total": 1
+        }
+      ],
+      "downloadCount": 0,
+      "downloadsOverTime": [
+        {
+          "yearMonth": "2026-07",
+          "total": 0
+        }
+      ],
+      "referenceCount": 0,
+      "citationCount": 0,
+      "citationsOverTime": [],
+      "partCount": 0,
+      "partOfCount": 0,
+      "versionCount": 0,
+      "versionOfCount": 0,
+      "created": "2026-07-15T19:59:23.000Z",
+      "registered": "2026-07-15T19:59:23.000Z",
+      "published": "2026",
+      "updated": "2026-07-15T19:59:23.000Z"
+    },
+    "relationships": {
+      "client": {
+        "data": {
+          "id": "cos.osf",
+          "type": "clients"
+        }
+      },
+      "provider": {
+        "data": {
+          "id": "cos",
+          "type": "providers"
+        }
+      },
+      "media": {
+        "data": {
+          "id": "10.17605/osf.io/6zxn5",
+          "type": "media"
+        }
+      },
+      "references": {
+        "data": []
+      },
+      "citations": {
+        "data": []
+      },
+      "parts": {
+        "data": []
+      },
+      "partOf": {
+        "data": []
+      },
+      "versions": {
+        "data": []
+      },
+      "versionOf": {
+        "data": []
+      }
+    }
+  }
+}
