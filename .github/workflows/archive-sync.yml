@@ -20,6 +20,9 @@ jobs:
         run: python tools/check_dois.py
       - name: OSF records and files
         run: python tools/osf_fetch.py
+      - name: Software Heritage save request
+        run: python tools/swh_save.py
+        continue-on-error: true
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
