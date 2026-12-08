@@ -17,10 +17,11 @@ The canonical publication is the page on symfield.ai. Files here are archival co
 
 - `source.md`: the publication's source file from the symfield.ai site, verbatim as of 2026-12-08. Equations are embedded as MathML (with TeX annotations), so the file is self-contained.
 - `paper.html`: a standalone rendering of the same source, with all equations as MathML and no external dependencies. Opens in any current browser.
+- `crossref-metadata.json`: the registered Crossref record.
 
 ## Crossref metadata
 
-The record is registered and the DOI resolves. The public Crossref REST API had not indexed it yet on 2026-12-08 (Crossref allows up to 24 hours), so `crossref-metadata.json` will be added once it appears. The deposit was made with the fields listed below.
+`crossref-metadata.json` is the record as returned by the public Crossref REST API (api.crossref.org/works/10.66516/eper1226), retrieved 2026-12-08.
 
 Deposit fields: record type Report; title as above; contributor Nicole Flynn, first author, ORCID https://orcid.org/0009-0002-9748-4680, affiliation Symfield Research; publisher Symfield Research; online publication date 2026-12-01; language English; resource URL https://symfield.ai/the-export-problem-for-evidence-across-physical-regimes/. The paper's own abstract was deposited.
 

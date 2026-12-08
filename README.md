@@ -11,13 +11,16 @@ A public archival record of publications by Nicole Flynn ([ORCID 0009-0002-9748-
   - `README.md`: DOI, original publication date, canonical URL, Wayback Machine snapshot, deposit details, revision history, computational artifacts and suggested citation;
   - `source.md`: the publication's source file as published, equations included;
   - `paper.html`: a standalone rendering with equations as MathML and no external dependencies;
-  - `crossref-metadata.json`: the registered record from the Crossref REST API, once Crossref has indexed it.
+  - `crossref-metadata.json`: the registered record from the Crossref REST API.
+- `osf/<GUID>/`: one folder per OSF DOI, containing the original files exactly as stored on OSF (every stored version), the OSF and DataCite metadata records, and a record page with identifiers, dates, license and version history.
+- `verification/`: DOI resolution checks and the results of the last archive run.
+- `tools/` and `.github/workflows/archive-sync.yml`: the scripts that retrieve Crossref, DataCite and OSF records and check DOI resolution. Re-run from the Actions tab.
 
 ## Scope
 
 Only material already published on symfield.ai is included. Drafts, unpublished research, credentials and private correspondence are excluded. Computational material that has not been published (for example the Debris reproducibility bundle) is noted but not included.
 
-OSF records are listed for completeness and are not modified here. Their registered landing pages remain on osf.io.
+OSF materials are preserved as unaltered copies. Their registered landing pages remain on osf.io and their OSF licenses are unchanged.
 
 ## Preservation
 
