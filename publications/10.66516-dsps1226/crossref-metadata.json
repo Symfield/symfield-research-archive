@@ -1,0 +1,145 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T03:02:08Z",
+      "timestamp": 1796698928225,
+      "version": "4.11.3"
+    },
+    "reference-count": 6,
+    "publisher": "Symfield Research",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "abstract": "<jats:p>This paper introduces phase-state as the foundational primitive of the Symfield mathematical research program, encompassing actuality and transformation without presupposing temporal parameterization or a separation between being and becoming. It distinguishes phase-state from its mathematical representation and investigates transition as an organizing principle through which the conditions of transformation may be characterized. Particular attention is given to relational admissibility, recursive modification of transformation rules, retained information, and the consequences of unrealized alternatives for subsequent transitions. Mathematical examples drawn from the E-Guard operator, recursive transformation models, and Debris as Predictive Compression illustrate how elements of the framework enter formal representation. The paper situates Symfield Phase-State in relation to established approaches to time and change, while identifying open questions concerning invariance, emergent boundaries, and predictive adequacy. Phase-state is proposed as a foundational starting position rather than a completed physical theory.</jats:p>",
+    "DOI": "10.66516/dsps1226",
+    "type": "report",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T02:18:46Z",
+      "timestamp": 1796696326000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Defining Symfield Phase-State"
+    ],
+    "prefix": "10.66516",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-9748-4680",
+        "authenticated-orcid": false,
+        "given": "Nicole",
+        "family": "Flynn",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Symfield Research"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56161",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref1",
+        "unstructured": "Flynn, Nicole. 2026. A Small Mathematical Object Worth Testing: E-Guard Operator. Symfield PBC."
+      },
+      {
+        "key": "ref2",
+        "unstructured": "Flynn, Nicole. From Curvature to Coherence: A Mathematical Framework for Non-Collapse Intelligence in Multi-Agent Systems. Symfield PBC."
+      },
+      {
+        "key": "ref3",
+        "unstructured": "Flynn, Nicole. 2026. Debris as Predictive Compression. Technical Research Note v0.3. Symfield PBC, September."
+      },
+      {
+        "key": "ref4",
+        "unstructured": "Flynn, Nicole. 2026. Tolerance-Modified Exactness and a Drift Diagnostic on Finite Chain Complexes. Symfield PBC. https://doi.org/10.17605/OSF.IO/NA8UD"
+      },
+      {
+        "key": "ref5",
+        "unstructured": "Flynn, Nicole. 2026. Mathematics, Apparatus, and the Limits of Description. Symfield PBC, September."
+      },
+      {
+        "key": "ref6",
+        "unstructured": "Flynn, Nicole. 2026. The World We Cannot Step Outside. Symfield PBC, November."
+      }
+    ],
+    "container-title": [],
+    "original-title": [],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T02:18:49Z",
+      "timestamp": 1796696329000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://symfield.ai/defining-symfield-phase-state/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "references-count": 6,
+    "URL": "https://doi.org/10.66516/dsps1226",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    }
+  }
+}
