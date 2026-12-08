@@ -27,6 +27,10 @@ OSF materials are preserved as unaltered copies. Their registered landing pages 
 - Each canonical page is captured in the Internet Archive Wayback Machine; snapshot URLs are in the ledger.
 - This repository is public. GitHub selects public repositories for its long-term Archive Program (the Arctic Code Vault and partner archives) by its own criteria; there is no opt-in setting, and inclusion is not guaranteed. Public visibility is what makes the repository eligible. The [Software Heritage](https://www.softwareheritage.org/) archive also crawls public GitHub repositories, and a capture can be requested at archive.softwareheritage.org/save.
 
+## License
+
+This repository uses several licenses, not one. Published papers are CC BY 4.0, Symfield's own code is MIT, and OSF materials keep the licenses they were published under. See [LICENSE.md](LICENSE.md).
+
 ## Citing
 
 Cite the DOI, not this repository. Suggested citations are in each publication folder and in the ledger.
