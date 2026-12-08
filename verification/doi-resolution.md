@@ -1,6 +1,6 @@
 # DOI resolution check
 
-Checked 2026-12-08 04:12 UTC from a GitHub Actions runner.
+Checked 2026-12-08 04:16 UTC from a GitHub Actions runner.
 
 | DOI | Agency | Registered URL (doi.org handle) | Final URL after redirects | HTTP status |
 |---|---|---|---|---|

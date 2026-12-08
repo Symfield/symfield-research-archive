@@ -1,0 +1,27 @@
+{
+  "origin": "https://github.com/Symfield/symfield-research-archive",
+  "save_request": [
+    200,
+    {
+      "id": 2740484,
+      "origin_url": "https://github.com/Symfield/symfield-research-archive",
+      "visit_type": "git",
+      "save_request_date": "2026-12-08T04:16:36.971789+00:00",
+      "save_request_status": "accepted",
+      "save_task_status": "pending",
+      "visit_status": null,
+      "visit_date": null,
+      "loading_task_id": 422807297,
+      "note": "",
+      "from_webhook": false,
+      "webhook_origin": "",
+      "snapshot_swhid": null,
+      "next_run": "2026-12-08T04:16:36.898583Z",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2740484/"
+    }
+  ],
+  "visits": [
+    404,
+    "{\"exception\":\"NotFoundExc\",\"reason\":\"Origin with url https://github.com/Symfield/symfield-research-archive not found!\"}"
+  ]
+}
