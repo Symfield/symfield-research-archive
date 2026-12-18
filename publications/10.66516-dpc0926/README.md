@@ -9,7 +9,8 @@
 | Original publication date | 2026-09-17 |
 | DOI registered | 2026-12-08 |
 | Canonical page | [https://symfield.ai/debris-as-predictive-compression/](https://symfield.ai/debris-as-predictive-compression/) |
-| Wayback Machine snapshot | [https://web.archive.org/web/20261208030514/https://symfield.ai/debris-as-predictive-compression/](https://web.archive.org/web/20261208030514/https://symfield.ai/debris-as-predictive-compression/) (captured 2026-12-08, HTTP 200, verified) |
+| Wayback Machine snapshot | [https://web.archive.org/web/20261208030514/https://symfield.ai/debris-as-predictive-compression/](https://web.archive.org/web/20261208030514/https://symfield.ai/debris-as-predictive-compression/) (captured 2026-12-08, HTTP 200, verified; v0.3) |
+| Wayback Machine snapshot, v0.4 | [https://web.archive.org/web/20261218010410/https://symfield.ai/debris-as-predictive-compression/](https://web.archive.org/web/20261218010410/https://symfield.ai/debris-as-predictive-compression/) (captured 2026-12-18 01:04 UTC, HTTP 200, verified with the CDX API; shows v0.4) |
 
 The canonical publication is the page on symfield.ai. Files here are archival copies.
 
