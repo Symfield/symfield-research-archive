@@ -2,7 +2,7 @@
 slug: "debris-as-predictive-compression"
 title: "Debris as Predictive Compression: An Exact Return Bias and an Open Equation Spine for Observer-Relative Coupling"
 pubDate: 2026-09-17
-updated: 2026-09-19
+updated: 2026-12-17
 author: "Nicole Flynn"
 description: "Can unrealized transitions leave detectable residue? A four-state stochastic model yields an exact 4.95% return bias, then maps an open path from predictive compression to observer-relative geometry, coupled debris fields and changing admissibility."
 summary: "Can transitions that never happened leave residue? A four-state model with an exact 4.95% return bias."
@@ -16,7 +16,16 @@ tags: ["Physical Sciences and Mathematics"]
 ghostSlug: "debris-as-predictive-compression"
 ---
 
-*Technical Research Note v0.3, September 18, 2026. v0.1 was published September 17; v0.2 the same day added §8a and companion note I (mechanism stress tests); v0.3 adds companion note II (Kn identifiability) and corrects the restoration-timing conclusion in §8a and in companion note I, §3. Contents: equation spine (§§1–15 and the research progression), companion note I, companion note II.*
+*Technical Research Note v0.4, December 17, 2026. Contents: equation spine (§§1–15 and the research progression), companion note I, companion note II.*
+
+**Summary of v0.4.** Three corrections, all in companion note II. The theorem, its closed form and every reported number are unchanged.
+
+**Change log**
+
+- **v0.4, December 17, 2026.** Companion note II, §0: the intervention identifies dependence of the first-return transition law, not of the admissible set. §1.3: the sampled monotonicity check is replaced by a coupling proof for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">m\ge2</annotation></semantics></math>; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m=1</annotation></semantics></math> is noted as degenerate. §3.2: the zero-weight countermodel is restated with a suppression flag updated at every step. Verdicts 1 and 4 are brought into line.
+- **v0.3, September 18, 2026.** Added companion note II (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>n</mi></msub><annotation encoding="application/x-tex">K_n</annotation></semantics></math> identifiability). Corrected the restoration-timing conclusion in §8a and in companion note I, §3.
+- **v0.2, September 17, 2026.** Added §8a and companion note I (mechanism stress tests).
+- **v0.1, September 17, 2026.** First publication.
 
 This note is written for readers who want the mathematics and not the motivation. It contains one theorem and one open spine, kept separate.
 
@@ -1446,7 +1455,7 @@ still requires the intervention
 ## Companion computational note II: Debris on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>n</mi></msub><annotation encoding="application/x-tex">K_n</annotation></semantics></math> , exact first-return law and identifiability of the unrealized-transition channel
 
 *Nicole Flynn / Symfield PBC. Computational test, September 17 to
-18, 2026; revision 2 after cross-review. Equation numbers (18) to (31a)
+18, 2026; revision 2 after cross-review; revision 3, December 17, 2026. Equation numbers (18) to (31a)
 refer to the equation spine above.*
 
 ### 0. Scope and what changed from the brief
@@ -1461,7 +1470,7 @@ is correct and is derived here by an independent route; the finite sum
 for
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Δ</mi><mrow><mi>j</mi><mo>,</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\Delta_{j,1}</annotation></semantics></math>
 is correct and has a closed form. The intervention identifies dependence
-of first-return admissibility on unrealized activations against every
+of the first-return transition law on unrealized activations against every
 model whose update ignores them, exactly. It does not identify permanent
 residue, accumulation, or
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
@@ -1660,33 +1669,70 @@ B_m(h)=p_m(h)-\frac1m=\frac{h^m}{m}-\frac1m+\frac{1-h^{m+1}-(1-h)^{m+1}}{h\,(m+1
 
 #### 1.3 Limits and monotonicity
 
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h\to0</annotation></semantics></math>
-:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>m</mi></msub><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p_m\to1</annotation></semantics></math>
-for every
+As 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>→</mo><msup><mn>0</mn><mo>+</mo></msup></mrow><annotation encoding="application/x-tex">h\to0^+</annotation></semantics></math>
+, 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p_m(h)\to1</annotation></semantics></math>
+ for every 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m\ge1</annotation></semantics></math>
-(every competitor is deleted; only the realized edge survives).
+: every competitor is deleted and only the realized edge survives. At 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h=1</annotation></semantics></math>
-:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>m</mi></msub><mo>=</mo><mn>1</mn><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">p_m=1/m</annotation></semantics></math>
-,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>m</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">B_m=0</annotation></semantics></math>
+, 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">p_m(1)=1/m</annotation></semantics></math>
+ and 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">B_m(1)=0</annotation></semantics></math>
 .
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><msub><mi>B</mi><mi>m</mi></msub><mi>/</mi><mi>∂</mi><mi>h</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\partial B_m/\partial h&lt;0</annotation></semantics></math>
-throughout
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>
-at every
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
-tested
-(
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m=3,5,9</annotation></semantics></math>
-at
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.2</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">h=0.2,0.5,0.8</annotation></semantics></math>
-),
-so the bias falls monotonically in
+
+For 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">m\ge2</annotation></semantics></math>
+ the bias is strictly decreasing in 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
-and vanishes only at
+. By §1.2, 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>𝔼</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><msub><mi>N</mi><mi>h</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">p_m(h)=\mathbb E\left[1/(m-N_h)\right]</annotation></semantics></math>
+, where 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>h</mi></msub><annotation encoding="application/x-tex">N_h</annotation></semantics></math>
+ is the number of competitors whose 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>
+ activation exceeds 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+. Hold the activation draws fixed and vary 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+. Raising 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+ can only remove competitors from the deleted set, so 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>h</mi></msub><annotation encoding="application/x-tex">N_h</annotation></semantics></math>
+ is non-increasing in 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+ on every draw, and 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><msub><mi>N</mi><mi>h</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(m-N_h)</annotation></semantics></math>
+ is non-increasing with it. For any 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><msub><mi>h</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>h</mi><mn>2</mn></msub><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;h_1&lt;h_2\le1</annotation></semantics></math>
+ there is positive probability that some competitor's activation lies in 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>h</mi><mn>1</mn></msub><mo>,</mo><msub><mi>h</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">(h_1,h_2]</annotation></semantics></math>
+, and on that event 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><msub><mi>h</mi><mn>1</mn></msub></msub><mo>&gt;</mo><msub><mi>N</mi><msub><mi>h</mi><mn>2</mn></msub></msub></mrow><annotation encoding="application/x-tex">N_{h_1}&gt;N_{h_2}</annotation></semantics></math>
+. Hence 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>h</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><msub><mi>p</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>h</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">p_m(h_1)&gt;p_m(h_2)</annotation></semantics></math>
+, so 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">B_m(h)&gt;0</annotation></semantics></math>
+ on 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>
+ and vanishes only at 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h=1</annotation></semantics></math>
+. This replaces the sampled check of revision 2 (
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><msub><mi>B</mi><mi>m</mi></msub><mi>/</mi><mi>∂</mi><mi>h</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\partial B_m/\partial h&lt;0</annotation></semantics></math>
+ at 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m=3,5,9</annotation></semantics></math>
+ and 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.2</mn><mo>,</mo><mn>0.5</mn><mo>,</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">h=0.2,0.5,0.8</annotation></semantics></math>
+), which agrees with it.
+
+The case 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m=1</annotation></semantics></math>
+ is degenerate: there are no competitors, 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≡</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p_1(h)\equiv1</annotation></semantics></math>
+ and 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≡</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">B_1(h)\equiv0</annotation></semantics></math>
 .
 
 In
@@ -2522,30 +2568,41 @@ with
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>0</mn></msub><mo>&gt;</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">a_0&gt;h</annotation></semantics></math>
 reproduces the full
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>
-curve, whatever it does afterwards. A stronger countermodel, due to the
-GPT review of this report, shows that even persistence over later
-returns does not identify deletion from
+curve, whatever it does afterwards.
+
+A stronger countermodel, arising from the GPT review of this report, shows that persistence over later returns does not establish deletion from the formal admissible set 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝒜</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathcal A_t</annotation></semantics></math>
-:
-set
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mi>e</mi></msub><mo>=</mo><mn>𝟏</mn><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>a</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mi>h</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">b_e=\mathbf 1[a_0(e)&gt;h]</annotation></semantics></math>
-,
-keep
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>∈</mo><msub><mi>𝒜</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">e\in\mathcal A_t</annotation></semantics></math>
-throughout, and give
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
-zero selection weight whenever
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mi>e</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b_e=1</annotation></semantics></math>
-.
-This reproduces the permanent-deletion step at every
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
-while formal admissibility never changes. Permanent residue,
-accumulation,
+. Keep the formal admissible set fixed throughout,
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>𝒜</mi><mo accent="true">̃</mo></mover><mi>t</mi></msub><mo>=</mo><mi>𝖤</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">\widetilde{\mathcal A}_t=\mathsf E,</annotation></semantics></math>
+
+and give each edge a persistent binary suppression flag, initialized by 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b_0(e)=0</annotation></semantics></math>
+. At each step, restrict activation, candidate formation and selection to the effective set
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝒮</mi><mi>t</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>e</mi><mo>∈</mo><mi>𝖤</mi><mo>:</mo><mspace width="0.222em"></mspace><msub><mi>b</mi><mi>t</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">\mathcal S_t=\{e\in\mathsf E:\ b_t(e)=0\},</annotation></semantics></math>
+
+so that suppressed edges carry zero selection weight. Apply the original activation and residue dynamics (20) to (24) to this effective set, and update the flag by
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>max</mo><mrow><mo stretchy="true" form="prefix">{</mo><msub><mi>b</mi><mi>t</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.222em"></mspace><mn>𝟏</mn><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>D</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>e</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mi>τ</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">b_{t+1}(e)=\max\left\{b_t(e),\ \mathbf 1[D_{t+1}(e)&gt;\tau]\right\}.</annotation></semantics></math>
+
+Couple the two models through identical activation draws on corresponding effective edges. At initialization 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝒮</mi><mn>0</mn></msub><mo>=</mo><msub><mi>𝒜</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\mathcal S_0=\mathcal A_0</annotation></semantics></math>
+. If 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝒮</mi><mi>t</mi></msub><mo>=</mo><msub><mi>𝒜</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal S_t=\mathcal A_t</annotation></semantics></math>
+, the two models produce the same candidates, the same realized transition and the same residue update, so the flag update gives 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝒮</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>𝒜</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\mathcal S_{t+1}=\mathcal A_{t+1}</annotation></semantics></math>
+. By induction the realized paths agree at every step, including under the paired interventions considered here. The two representations therefore agree on every realized-path statistic at every return horizon while differing in their formal treatment of admissibility. This is a statement about representation: the effective set reproduces the original admissibility dynamics exactly, and no second mechanism is implied.
+
+At the first return, conditional on return occurring, permanence, accumulation and 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
-,
-and membership in
+ are invisible to the intervention; the probability of return itself may depend on 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+ (§1.4). Membership in 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝒜</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathcal A_t</annotation></semantics></math>
-are all invisible to the path-level intervention. What the intervention
+ is invisible to it at every 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+. What the intervention
 identifies at
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>
 is precisely: the first-return transition law carries thresholded memory
@@ -2758,11 +2815,13 @@ as
 ,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>m</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">p_m(1)=1/m</annotation></semantics></math>
 ,
-and
+and, for 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">m\ge2</annotation></semantics></math>
+, 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mi>m</mi></msub><annotation encoding="application/x-tex">B_m</annotation></semantics></math>
-strictly decreasing in
+ strictly decreasing in 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
-;
+ (coupling argument, §1.3);
 independence of the first-return selection from
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
 under assumptions A1 to A5; the marginal-design
@@ -2813,19 +2872,11 @@ and with the class it defeats, and the class it does not, named
 precisely.
 
 **4. What remains compatible with other hidden
-mechanisms.** Everything beyond the threshold event. At
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>
-the intervention cannot distinguish permanent deletion from transient
-suppression, cannot see
+mechanisms.** Everything beyond the threshold event. At the first return, conditional on return occurring, the selection law cannot distinguish permanent deletion from transient suppression, nor identify the decay parameter 
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
-,
-and cannot see residue accumulation. At every
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
-it cannot distinguish deletion from
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝒜</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathcal A_t</annotation></semantics></math>
-from persistent zero selection weight with
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝒜</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\mathcal A_t</annotation></semantics></math>
-unchanged. Distinguishing permanent from transient needs
+ or residue accumulation. The probability of return itself may depend on 
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+. At every return horizon, realized-path observations remain insufficient to distinguish formal deletion from dynamically maintained zero selection weight under the construction in §3.2. Distinguishing permanent from transient needs
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k\ge2</annotation></semantics></math>
 (
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Δ</mi><mrow><mi>j</mi><mo>,</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">\Delta_{j,2}</annotation></semantics></math>
