@@ -15,7 +15,7 @@ The canonical publication is the page on symfield.ai. Files here are archival co
 
 ## Files
 
-- `source.md`: the publication's source file from the symfield.ai site as first published on 2026-12-19. Equations are TeX between `$$` marks, rendered by KaTeX on the site.
+- `source.md`: the publication's source file from the symfield.ai site, current as of 2026-12-20 (see Revision history). Equations are TeX between `$$` marks, rendered by KaTeX on the site.
 - `reproducibility/Debris-01-10-GPT-Consolidated-Reproducibility.zip`: the consolidated GPT reproducibility record for Experiments 01 to 10 (11 independent GPT result archives and their common inputs), unchanged.
 - `reproducibility/Claude-Debris-Finals-SNS01-to-Debris10.zip`: Claude's final result packages for SNS 01 through Debris 10 and the two frozen SNS protocols, unchanged.
 - `reproducibility/SHA256SUMS`: SHA-256 of both outer archives.
@@ -25,8 +25,15 @@ The canonical publication is the page on symfield.ai. Files here are archival co
 Checked 2026-12-20 against the hashes printed in the paper (§10 and Appendix B).
 
 - GPT consolidated archive: SHA-256 `5817faac…a079`, matches Appendix B. All 11 GPT result archive hashes listed in its `MANIFEST.sha256` match the Appendix B GPT column.
-- Claude finals bundle: the outer zip (`cb1d3120…f879`) is a packaging wrapper and is not itself cited in the paper. Every inner result zip matches its Appendix B Claude counterpart hash: SNS 01, SNS 02, C-Calc 03, 04, 05, 06, 07, 08, 09, 10. This includes SNS 02, 04 and 05, which the paper marks "reported by Claude"; those bytes are now present and verified.
+- Claude finals bundle: the outer zip (`cb1d3120…f879`) is a packaging wrapper and is not itself cited in the paper. Every inner result zip matches its Appendix B Claude counterpart hash: SNS 01, SNS 02, C-Calc 03, 04, 05, 06, 07, 08, 09, 10. This includes SNS 02, 04 and 05, which the paper first marked "reported by Claude"; those bytes are now present and verified, and the label was removed from those three rows on 2026-12-20.
 - Not in either bundle: Claude's Experiment 01 package (`0355b9fb…b8ff`) and its reconciliation (`82f101f5…36a8`), and the three earlier archives cited in §10 (GPT reproducibility archive `ff11189f…e32d`, Claude consolidated archive `8b3e39bb…ba27`, Claude recomputation of the GPT perturbation record `6ec6d9a4…a9f6`). These remain cited by hash only.
+
+## Revision history
+
+| Date | Change |
+|---|---|
+| 2026-12-19 | Published (posted on symfield.ai 2026-12-20). |
+| 2026-12-20 | DOI registered. Minor in-situ edit, same DOI: "(reported by Claude)" removed from the Appendix B hash labels for SNS 02, 04 and 05 after those archives were verified against the bundles here. The labels on Experiment 01 and its reconciliation remain. Homepage featured metadata added (slot 3, replacing Part I). No change to any result. |
 
 ## Licensing
 

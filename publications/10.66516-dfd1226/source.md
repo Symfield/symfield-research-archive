@@ -6,6 +6,8 @@ author: "Nicole Flynn"
 description: "The replication and adversarial record for Debris as Predictive Compression. The exact return law is recovered; controlled equivalences delimit what executability can identify; archival wind-tunnel comparisons separate predictive compression from physical retention; and exact enumeration of two finite Petri nets traces how distinctions are lost, left unresolved, or remain consequential."
 summary: "The replication record for Debris: what executability can identify, and what survives an occurrence."
 status: "published"
+featured: true
+featuredOrder: 3
 draft: false
 doi: "10.66516/dfd1226"
 topics: ["Mathematics & Geometry", "Physics"]
@@ -490,10 +492,10 @@ The archived wind-tunnel data are from [Gamella et al. (2025)](https://doi.org/1
 | 01 Wind tunnel | `36926cb3f30b7bf664ad28223083a413553f49c5c2ee349a7c438c5101d38f07` | `0355b9fbaee7549367e10074f78ab96e6c36010783c7872676fa91bbc880b8ff` (reported by Claude) |
 | 01 reconciliation | N/A | `82f101f5d5882c7eeb9ebeb2498905bb53b23d8b88bfbfd85256aff427e336a8` (reported by Claude) |
 | SNS 01 | `7d94a3b0124d41e1f90813e4694bcd307718eb5a2a88d2033c98ab8b4a6a5838` | `99782e021f43a660cf6dba029ec0348867509e81e302d06ca462ab6a7000815f` |
-| SNS 02 | `49f82fb9f58638873c1b61ccb9388b58e884a182e9f63ac76006e0b50ffc6946` | `b107ca3d8e41fb34a3659904472b1536b022f6ee6eb22048348e5f572edd1745` (reported by Claude) |
+| SNS 02 | `49f82fb9f58638873c1b61ccb9388b58e884a182e9f63ac76006e0b50ffc6946` | `b107ca3d8e41fb34a3659904472b1536b022f6ee6eb22048348e5f572edd1745` |
 | C-Calc 03 (method variants) | `9851886514ffef52be8621be18f2847ad00f1e7f4ded80b4071dd3d9ef941701` | `74a6b377220074c51031c051c2ca4537249b602d402e9ac95ab69628863472c0` |
-| 04 | `b53ed63d6aa0c699c374dfb261f52aaa31a4a9456ab840b17ed40b2400dba2ef` | `ea3d20b40afa4ba78983ab7db6f6844626992fb187557afd4cbb226771cf238e` (reported by Claude) |
-| 05 | `74c56cdeabf70ca1cfd6c692cdae88b4a786114810368c43547b34546286a03e` | `7f915d08372b9f2975ad0f9124956dbfb25b2f3436f7cd60edbc9e4f50f91c53` (reported by Claude) |
+| 04 | `b53ed63d6aa0c699c374dfb261f52aaa31a4a9456ab840b17ed40b2400dba2ef` | `ea3d20b40afa4ba78983ab7db6f6844626992fb187557afd4cbb226771cf238e` |
+| 05 | `74c56cdeabf70ca1cfd6c692cdae88b4a786114810368c43547b34546286a03e` | `7f915d08372b9f2975ad0f9124956dbfb25b2f3436f7cd60edbc9e4f50f91c53` |
 | 06 | `9c8446437f563112ecf3680df8cf429eb9ce9efcf0382ce3c327f052e080ec02` | `37d377b18fc851d4723a3f9839d9f0a416a7460d28f2ec1f145d9ada92c94f4c` |
 | 07 | `6b11fec587b7a42187082234a93fbcb0cb76d86a556f25b1d00054a956491da2` | `0e480fb53fe2448020f89746edfc95a64f197f0904ab01e79155cb5820144519` |
 | 08 | `b1351022091d7a839dcca04b23b301739de4a53e8c9a4ffdaa5cdac2d2f63019` | `bfd3491ef2c264996a84ed948706e3184e7816d7f2d363f4aa45eb06a19549a0` |
