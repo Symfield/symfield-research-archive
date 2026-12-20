@@ -1,6 +1,6 @@
 # Symfield Research publication ledger
 
-Author: Nicole Flynn, [ORCID 0009-0002-9748-4680](https://orcid.org/0009-0002-9748-4680). Last updated 2026-12-08. DOI resolution is checked in [verification/doi-resolution.md](verification/doi-resolution.md).
+Author: Nicole Flynn, [ORCID 0009-0002-9748-4680](https://orcid.org/0009-0002-9748-4680). Last updated 2026-12-20. DOI resolution is checked in [verification/doi-resolution.md](verification/doi-resolution.md).
 
 symfield.ai is the canonical publication destination for every Crossref DOI below. Copies in this repository are archival.
 
@@ -13,6 +13,7 @@ symfield.ai is the canonical publication destination for every Crossref DOI belo
 | [10.66516/eper1226](https://doi.org/10.66516/eper1226) | The Export Problem for Evidence Across Physical Regimes | 2026-12-01 | 2026-12-08 | [symfield.ai](https://symfield.ai/the-export-problem-for-evidence-across-physical-regimes/) | [2026-12-08](https://web.archive.org/web/20261208030520/https://symfield.ai/the-export-problem-for-evidence-across-physical-regimes/) | [publications/10.66516-eper1226](publications/10.66516-eper1226/) |
 | [10.66516/cdp1226](https://doi.org/10.66516/cdp1226) | Cybernetics and the Dynamics of Possibility | 2026-12-05 | 2026-12-08 | [symfield.ai](https://symfield.ai/cybernetics-and-the-dynamics-of-possibility/) | [2026-12-08](https://web.archive.org/web/20261208030629/https://symfield.ai/cybernetics-and-the-dynamics-of-possibility/) | [publications/10.66516-cdp1226](publications/10.66516-cdp1226/) |
 | [10.66516/mald0926](https://doi.org/10.66516/mald0926) | Mathematics, Apparatus, and the Limits of Description | 2026-09-19 | 2026-12-08 | [symfield.ai](https://symfield.ai/mathematics-apparatus-and-the-limits-of-description/) | [2026-12-08](https://web.archive.org/web/20261208030722/https://symfield.ai/mathematics-apparatus-and-the-limits-of-description/) | [publications/10.66516-mald0926](publications/10.66516-mald0926/) |
+| [10.66516/dfd1226](https://doi.org/10.66516/dfd1226) | Debris II: The Fate of Distinctions. Executability, Identifiability and Consequential Survival | 2026-12-19 | 2026-12-20 | [symfield.ai](https://symfield.ai/debris-ii-the-fate-of-distinctions/) | pending | [publications/10.66516-dfd1226](publications/10.66516-dfd1226/) |
 
 Every snapshot above was submitted through the Wayback Machine's Save Page Now service on 2026-12-08 and verified in the Wayback CDX index (HTTP 200). Each captured page contains its DOI and suggested citation.
 
@@ -43,3 +44,4 @@ No other Symfield work has a Crossref DOI. Papers deposited in 2025 are retired 
 - Flynn, N. (2026). The Export Problem for Evidence Across Physical Regimes. Symfield Research. https://doi.org/10.66516/eper1226
 - Flynn, N. (2026). Cybernetics and the Dynamics of Possibility. Symfield Research. https://doi.org/10.66516/cdp1226
 - Flynn, N. (2026). Mathematics, Apparatus, and the Limits of Description. Symfield Research. https://doi.org/10.66516/mald0926
+- Flynn, N. (2026). Debris II: The Fate of Distinctions. Executability, Identifiability and Consequential Survival. Symfield Research. https://doi.org/10.66516/dfd1226
